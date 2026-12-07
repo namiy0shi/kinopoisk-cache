@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "movies": [
     {
       "rank": 1,
@@ -631,7 +631,7 @@
       "title": "Проект «Конец света»",
       "release_date": "2026",
       "vote_average": 8.366,
-      "poster_path": "/lGNWODvZnfiocvegYSw1bYnm6pt.jpg"
+      "poster_path": "/jucD9FzLjVsFfBiFcSdoLa6rPOl.jpg"
     },
     {
       "rank": 81,
@@ -679,7 +679,7 @@
       "title": "Человек-паук: Паутина вселенных",
       "release_date": "2023",
       "vote_average": 8.341,
-      "poster_path": "/wH0kbTvbrvtlCygso7Ye2ZfGfM1.jpg"
+      "poster_path": "/hsGAxOqbH0UNpIJPMsVRA6dFf85.jpg"
     },
     {
       "rank": 87,
@@ -935,7 +935,7 @@
       "title": "Принцесса Мононоке",
       "release_date": "1997",
       "vote_average": 8.274,
-      "poster_path": "/9KTitmfY0YptQTAD1vnm8rxXo0l.jpg"
+      "poster_path": "/8rQhVh5Dn3RQpCIuLC5Ee7Klzo5.jpg"
     },
     {
       "rank": 119,
@@ -2119,7 +2119,7 @@
       "title": "Крепкий орешек",
       "release_date": "1988",
       "vote_average": 8.045,
-      "poster_path": "/bIDUVu4QTAvNLEZqTml5vka8ElV.jpg"
+      "poster_path": "/1lJqpafz55mI3I5EdH8Wyz7HZsF.jpg"
     },
     {
       "rank": 267,
@@ -7997,5 +7997,5 @@
     }
   ],
   "movies_cover": "https://avatars.mds.yandex.net/get-kinopoisk-image/10768063/6ee58c2f-f92c-4eda-89e1-85621b2b5509/orig",
-  "series_cover": "https://avatars.mds.yandex.net/get-kinopoisk-image/10768063/500f3bb3-f177-4fd6-a4b1-1a472f22e850/orig"
+  "series_cover": "https://avatars.mds.yandex.net/get-kinopoisk-image/16490236/7ef4fd45-bd85-4b2f-a854-fb10b762ccbd/orig"
 }
