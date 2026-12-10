@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "movies": [
     {
       "rank": 1,
@@ -3984,6 +3984,14 @@
       "release_date": "2005",
       "vote_average": 7.33,
       "poster_path": "/vNjfpcetUTMU8wo22Wo7p7jGuFg.jpg"
+    },
+    {
+      "rank": 500,
+      "id": 489,
+      "title": "Умница Уилл Хантинг",
+      "release_date": "1997",
+      "vote_average": null,
+      "poster_path": "/oUNOV8pKhvjLR4RzpkiwAH8i2Qh.jpg"
     }
   ],
   "series": [
@@ -7988,6 +7996,6 @@
       "poster_path": "/jArXlsLeIEsgoS13whjawePPpjh.jpg"
     }
   ],
-  "movies_cover": "https://avatars.mds.yandex.net/get-kinopoisk-image/10703859/38615dd4-5ad8-41c6-99da-271b1e8df01d/orig",
-  "series_cover": "https://avatars.mds.yandex.net/get-kinopoisk-image/10900341/14c13819-6f53-42e4-b608-9f8432738657/orig"
+  "movies_cover": "https://avatars.mds.yandex.net/get-kinopoisk-image/10835644/3cd69aa3-5f07-4414-90b1-7120a4db0e94/orig",
+  "series_cover": "https://avatars.mds.yandex.net/get-kinopoisk-image/10835644/e6d9d649-2596-4f70-a38e-4ebe58ce191a/orig"
 }
