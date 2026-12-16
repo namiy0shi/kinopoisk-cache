@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "movies": [
     {
       "rank": 1,
@@ -78,7 +78,7 @@
       "id": 1582311,
       "title": "Рай под ногами матерей 2: Письмо матери",
       "release_date": "2026",
-      "vote_average": 8.693,
+      "vote_average": 8.691,
       "poster_path": "/vLuuNEpNTieI6pOnTjQ36JjjWcp.jpg"
     },
     {
@@ -307,19 +307,19 @@
     },
     {
       "rank": 40,
-      "id": 760774,
-      "title": "Одна жизнь",
-      "release_date": "2023",
-      "vote_average": 8.533,
-      "poster_path": "/akv4C3fj2lWIX5w5kp1XBWRAEWa.jpg"
-    },
-    {
-      "rank": 41,
       "id": 88564,
       "title": "Судьба человека",
       "release_date": "1959",
       "vote_average": 8.533,
       "poster_path": "/bX79WuQ0ojHGoQNNtlvXIcCUGfd.jpg"
+    },
+    {
+      "rank": 41,
+      "id": 760774,
+      "title": "Одна жизнь",
+      "release_date": "2023",
+      "vote_average": 8.532,
+      "poster_path": "/akv4C3fj2lWIX5w5kp1XBWRAEWa.jpg"
     },
     {
       "rank": 42,
@@ -406,7 +406,7 @@
       "id": 1424967,
       "title": "Диодорова. Против течения",
       "release_date": "2025",
-      "vote_average": 8.493,
+      "vote_average": 8.492,
       "poster_path": "/gEtyKiBYNCWHWFnhZ3lcBrswR5X.jpg"
     },
     {
@@ -558,7 +558,7 @@
       "id": 1273698,
       "title": "Первый на Олимпе",
       "release_date": "2025",
-      "vote_average": 8.401,
+      "vote_average": 8.4,
       "poster_path": "/ix7BtI0WNBzkSPSihuhFe8lVQaR.jpg"
     },
     {
@@ -566,7 +566,7 @@
       "id": 583833,
       "title": "Пальма",
       "release_date": "2021",
-      "vote_average": 8.396,
+      "vote_average": 8.395,
       "poster_path": "/agFNiQQB6Ja3uwz0C3vVPP0IB7x.jpg"
     },
     {
@@ -606,7 +606,7 @@
       "id": 980477,
       "title": "Нэчжа побеждает Царя драконов",
       "release_date": "2025",
-      "vote_average": 8.384,
+      "vote_average": 8.383,
       "poster_path": "/aQNidU21LsOGSxk08CKFkEucQ1B.jpg"
     },
     {
@@ -806,7 +806,7 @@
       "id": 1226743,
       "title": "Ненормальный",
       "release_date": "2024",
-      "vote_average": 8.305,
+      "vote_average": 8.306,
       "poster_path": "/sCgjy9WlV9i33HtGH2gVloQl7Vz.jpg"
     },
     {
@@ -822,7 +822,7 @@
       "id": 1218925,
       "title": "Человек-бензопила. Фильм: История Резе",
       "release_date": "2025",
-      "vote_average": 8.3,
+      "vote_average": 8.301,
       "poster_path": "/f4Bv4JWv85zHSisuq7SD2WeuJGr.jpg"
     },
     {
@@ -830,7 +830,7 @@
       "id": 1464805,
       "title": "Группа крови",
       "release_date": "2025",
-      "vote_average": 8.3,
+      "vote_average": 8.301,
       "poster_path": "/2MxCa3MZu9LRfVzeeZVxRKGVlfG.jpg"
     },
     {
@@ -870,7 +870,7 @@
       "id": 65142,
       "title": "Самая обаятельная и привлекательная",
       "release_date": "1985",
-      "vote_average": 8.289,
+      "vote_average": 8.29,
       "poster_path": "/phy8a5Gja6avjQFialfRMNXKqNA.jpg"
     },
     {
@@ -907,14 +907,6 @@
     },
     {
       "rank": 115,
-      "id": 791523,
-      "title": "Ведьмин лес",
-      "release_date": "2026",
-      "vote_average": 8.281,
-      "poster_path": "/rTE8GWxbhVwF74YJfTCcOQaGaO4.jpg"
-    },
-    {
-      "rank": 116,
       "id": 20879,
       "title": "Свадьба в Малиновке",
       "release_date": "1967",
@@ -922,7 +914,7 @@
       "poster_path": "/oxVGHc6slieNkMmXaShGk7LcJrw.jpg"
     },
     {
-      "rank": 117,
+      "rank": 116,
       "id": 618588,
       "title": "Артур, ты король",
       "release_date": "2024",
@@ -930,7 +922,7 @@
       "poster_path": "/aufA1yiiDpQF8YELXRV16T5aSrG.jpg"
     },
     {
-      "rank": 118,
+      "rank": 117,
       "id": 38359,
       "title": "Калина красная",
       "release_date": "1974",
@@ -938,7 +930,7 @@
       "poster_path": "/eUDyVxNNZHmqhEV3gtojazJWTOi.jpg"
     },
     {
-      "rank": 119,
+      "rank": 118,
       "id": 1260853,
       "title": "Роднина",
       "release_date": "2025",
@@ -946,7 +938,7 @@
       "poster_path": "/dBsXuFQdS2n2asxRDLTjwDk6EMc.jpg"
     },
     {
-      "rank": 120,
+      "rank": 119,
       "id": 128,
       "title": "Принцесса Мононоке",
       "release_date": "1997",
@@ -954,7 +946,7 @@
       "poster_path": "/8rQhVh5Dn3RQpCIuLC5Ee7Klzo5.jpg"
     },
     {
-      "rank": 121,
+      "rank": 120,
       "id": 1402,
       "title": "В погоне за счастьем",
       "release_date": "2006",
@@ -962,7 +954,7 @@
       "poster_path": "/lL0USBLkbymo7U3PwOlbV8ymPsI.jpg"
     },
     {
-      "rank": 122,
+      "rank": 121,
       "id": 207,
       "title": "Общество мертвых поэтов",
       "release_date": "1989",
@@ -970,7 +962,7 @@
       "poster_path": "/3arZfAoxXaelFOVnWYR3WChTJcQ.jpg"
     },
     {
-      "rank": 123,
+      "rank": 122,
       "id": 346648,
       "title": "Приключения Паддингтона 2",
       "release_date": "2017",
@@ -978,7 +970,7 @@
       "poster_path": "/rqegEjWMbVXiE5XhPJ4NhvDU8ps.jpg"
     },
     {
-      "rank": 124,
+      "rank": 123,
       "id": 315465,
       "title": "Ученик чудовища",
       "release_date": "2015",
@@ -986,7 +978,7 @@
       "poster_path": "/6uIycsGE257YUvgdhJNyFio8JFz.jpg"
     },
     {
-      "rank": 125,
+      "rank": 124,
       "id": 27861,
       "title": "Мимино",
       "release_date": "1978",
@@ -994,7 +986,7 @@
       "poster_path": "/61reasUU2uxRFQhxfKdvVHHMOsl.jpg"
     },
     {
-      "rank": 126,
+      "rank": 125,
       "id": 68718,
       "title": "Джанго освобожденный",
       "release_date": "2012",
@@ -1002,7 +994,7 @@
       "poster_path": "/9TqgGueg974s9Vw3U1rCYK30QP3.jpg"
     },
     {
-      "rank": 127,
+      "rank": 126,
       "id": 673,
       "title": "Гарри Поттер и узник Азкабана",
       "release_date": "2004",
@@ -1010,7 +1002,7 @@
       "poster_path": "/mncDize7FLO9RBovXKZ7LefUkbu.jpg"
     },
     {
-      "rank": 128,
+      "rank": 127,
       "id": 11036,
       "title": "Дневник памяти",
       "release_date": "2004",
@@ -1018,7 +1010,7 @@
       "poster_path": "/vQWkMYdy0D4MiDngHG7Y0NQY7xe.jpg"
     },
     {
-      "rank": 129,
+      "rank": 128,
       "id": 8358,
       "title": "Изгой",
       "release_date": "2000",
@@ -1026,7 +1018,7 @@
       "poster_path": "/7pt1wFiuCai9BGGwNoQ0vgcfs1T.jpg"
     },
     {
-      "rank": 130,
+      "rank": 129,
       "id": 324786,
       "title": "По соображениям совести",
       "release_date": "2016",
@@ -1034,7 +1026,7 @@
       "poster_path": "/A4Q3CdaQzbPwDI1gnE7WX5585rJ.jpg"
     },
     {
-      "rank": 131,
+      "rank": 130,
       "id": 2649,
       "title": "Игра",
       "release_date": "1997",
@@ -1042,15 +1034,15 @@
       "poster_path": "/lVzcrhbbjDxrkJLhB4gfSL9rKGN.jpg"
     },
     {
-      "rank": 132,
+      "rank": 131,
       "id": 32336,
       "title": "Вокзал для двоих",
       "release_date": "1983",
-      "vote_average": 8.25,
+      "vote_average": 8.251,
       "poster_path": "/vEZC98nct2DdZyBzOn8HFC2F0UT.jpg"
     },
     {
-      "rank": 133,
+      "rank": 132,
       "id": 50014,
       "title": "Прислуга",
       "release_date": "2011",
@@ -1058,7 +1050,7 @@
       "poster_path": "/fRJ69DqMiZAk9HMRTTZNAYeIS0Y.jpg"
     },
     {
-      "rank": 134,
+      "rank": 133,
       "id": 39768,
       "title": "Берегись автомобиля",
       "release_date": "1966",
@@ -1066,7 +1058,7 @@
       "poster_path": "/wSqpPo4rSH4OIwfLyUxRHqfqBZI.jpg"
     },
     {
-      "rank": 135,
+      "rank": 134,
       "id": 66091,
       "title": "Жестокий романс",
       "release_date": "1984",
@@ -1074,7 +1066,7 @@
       "poster_path": "/ji88xUX6D5IQAU7SdTo0ZHupO1F.jpg"
     },
     {
-      "rank": 136,
+      "rank": 135,
       "id": 14756,
       "title": "Ип Ман",
       "release_date": "2008",
@@ -1082,7 +1074,7 @@
       "poster_path": "/dMuAyC6JfyX7mziFy6YWNAv6orB.jpg"
     },
     {
-      "rank": 137,
+      "rank": 136,
       "id": 1311031,
       "title": "Истребитель демонов: Бесконечная крепость",
       "release_date": "2025",
@@ -1090,15 +1082,7 @@
       "poster_path": "/rz1jMKpu4rq2wiKMyILF06aiSwP.jpg"
     },
     {
-      "rank": 138,
-      "id": 437068,
-      "title": "Таксист",
-      "release_date": "2017",
-      "vote_average": 8.239,
-      "poster_path": "/4xVDYysqRwR1dIq9fRzt7qYIhj6.jpg"
-    },
-    {
-      "rank": 139,
+      "rank": 137,
       "id": 406997,
       "title": "Чудо",
       "release_date": "2017",
@@ -1106,7 +1090,15 @@
       "poster_path": "/hRClAuV3PVW2ybSaM8AsOMK77pI.jpg"
     },
     {
-      "rank": 140,
+      "rank": 138,
+      "id": 437068,
+      "title": "Таксист",
+      "release_date": "2017",
+      "vote_average": 8.238,
+      "poster_path": "/4xVDYysqRwR1dIq9fRzt7qYIhj6.jpg"
+    },
+    {
+      "rank": 139,
       "id": 71662,
       "title": "Приходи на меня посмотреть",
       "release_date": "2001",
@@ -1114,7 +1106,7 @@
       "poster_path": "/y5BxwUR2MF5Lp3ghXKlDUDVwrQB.jpg"
     },
     {
-      "rank": 141,
+      "rank": 140,
       "id": 380,
       "title": "Человек дождя",
       "release_date": "1988",
@@ -1122,7 +1114,7 @@
       "poster_path": "/mhdFqXV8d3pvCWrjFgzjPPyb9XR.jpg"
     },
     {
-      "rank": 142,
+      "rank": 141,
       "id": 808,
       "title": "Шрэк",
       "release_date": "2001",
@@ -1130,7 +1122,7 @@
       "poster_path": "/oQh2HpAXRIr2ZCSmYuH8NIMRxyP.jpg"
     },
     {
-      "rank": 143,
+      "rank": 142,
       "id": 38361,
       "title": "Свой среди чужих, чужой среди своих",
       "release_date": "1974",
@@ -1138,7 +1130,7 @@
       "poster_path": "/dU6tq1D3Pgim4BorcejuHLyofCJ.jpg"
     },
     {
-      "rank": 144,
+      "rank": 143,
       "id": 359724,
       "title": "Ford против Ferrari",
       "release_date": "2019",
@@ -1146,12 +1138,20 @@
       "poster_path": "/579BjDiFrK9VK8EnKZzYwtGGXCg.jpg"
     },
     {
-      "rank": 145,
+      "rank": 144,
       "id": 82737,
       "title": "Война",
       "release_date": "2002",
       "vote_average": 8.227,
       "poster_path": "/AylHKHuI8DC5Z9pERvYQBLCvsk.jpg"
+    },
+    {
+      "rank": 145,
+      "id": 791523,
+      "title": "Ведьмин лес",
+      "release_date": "2026",
+      "vote_average": 8.223,
+      "poster_path": "/rTE8GWxbhVwF74YJfTCcOQaGaO4.jpg"
     },
     {
       "rank": 146,
@@ -1195,6 +1195,14 @@
     },
     {
       "rank": 151,
+      "id": 20848,
+      "title": "Белое солнце пустыни",
+      "release_date": "1970",
+      "vote_average": 8.202,
+      "poster_path": "/slUxfkPILNh9iZPhuhMSf8C1TsR.jpg"
+    },
+    {
+      "rank": 152,
       "id": 9912,
       "title": "Самый быстрый Indian",
       "release_date": "2005",
@@ -1202,36 +1210,28 @@
       "poster_path": "/oBFzq9Fdb8GIg8Pc2oFVTvkUmDZ.jpg"
     },
     {
-      "rank": 152,
-      "id": 20848,
-      "title": "Белое солнце пустыни",
-      "release_date": "1970",
-      "vote_average": 8.201,
-      "poster_path": "/slUxfkPILNh9iZPhuhMSf8C1TsR.jpg"
-    },
-    {
       "rank": 153,
       "id": 546554,
       "title": "Достать ножи",
       "release_date": "2019",
-      "vote_average": 8.199,
+      "vote_average": 8.2,
       "poster_path": "/mGfb75tcFWxuT8esS1isHrNFE90.jpg"
     },
     {
       "rank": 154,
-      "id": 1273694,
-      "title": "Битва моторов",
-      "release_date": "2026",
-      "vote_average": 8.199,
-      "poster_path": "/rzVGksAYeWyqyN7acedRSWBQneU.jpg"
-    },
-    {
-      "rank": 155,
       "id": 700553,
       "title": "Земля Эльзы",
       "release_date": "2020",
       "vote_average": 8.199,
       "poster_path": "/zke1es4uv9r6at1PiS6uU1RqhcD.jpg"
+    },
+    {
+      "rank": 155,
+      "id": 1273694,
+      "title": "Битва моторов",
+      "release_date": "2026",
+      "vote_average": 8.197,
+      "poster_path": "/rzVGksAYeWyqyN7acedRSWBQneU.jpg"
     },
     {
       "rank": 156,
@@ -1310,7 +1310,7 @@
       "id": 585257,
       "title": "Огонь",
       "release_date": "2020",
-      "vote_average": 8.179,
+      "vote_average": 8.18,
       "poster_path": "/9PVoOyrKda9xYVg8tlrK4wxJaxf.jpg"
     },
     {
@@ -1499,6 +1499,14 @@
     },
     {
       "rank": 189,
+      "id": 56547,
+      "title": "Гараж",
+      "release_date": "1980",
+      "vote_average": 8.147,
+      "poster_path": "/6RnHUa3h5Dfe1fRXjdvsJFDaWSO.jpg"
+    },
+    {
+      "rank": 190,
       "id": 911430,
       "title": "F1",
       "release_date": "2025",
@@ -1506,23 +1514,7 @@
       "poster_path": "/XDDweAK5vyUwCoX1NYbu9HlwFK.jpg"
     },
     {
-      "rank": 190,
-      "id": 56547,
-      "title": "Гараж",
-      "release_date": "1980",
-      "vote_average": 8.146,
-      "poster_path": "/6RnHUa3h5Dfe1fRXjdvsJFDaWSO.jpg"
-    },
-    {
       "rank": 191,
-      "id": 1103621,
-      "title": "Бабушка на миллион",
-      "release_date": "2024",
-      "vote_average": 8.144,
-      "poster_path": "/b9fgVHr9KDRDGmXN8k1gLWMqOVU.jpg"
-    },
-    {
-      "rank": 192,
       "id": 20312,
       "title": "Трасса 60",
       "release_date": "2002",
@@ -1530,7 +1522,7 @@
       "poster_path": "/rvwuzYMo26nsGsf3GCaID8I3XsW.jpg"
     },
     {
-      "rank": 193,
+      "rank": 192,
       "id": 96721,
       "title": "Гонка",
       "release_date": "2013",
@@ -1538,7 +1530,7 @@
       "poster_path": "/bLNKTkaJJvT7oR9Q2kyOQHmDCSR.jpg"
     },
     {
-      "rank": 194,
+      "rank": 193,
       "id": 13223,
       "title": "Гран Торино",
       "release_date": "2008",
@@ -1546,7 +1538,23 @@
       "poster_path": "/k4SlXMkoosIiWC8toXywDqpVOSW.jpg"
     },
     {
+      "rank": 194,
+      "id": 1103621,
+      "title": "Бабушка на миллион",
+      "release_date": "2024",
+      "vote_average": 8.141,
+      "poster_path": "/b9fgVHr9KDRDGmXN8k1gLWMqOVU.jpg"
+    },
+    {
       "rank": 195,
+      "id": 650076,
+      "title": "Белый снег",
+      "release_date": "2021",
+      "vote_average": 8.139,
+      "poster_path": "/vDcAdadkXOtcCxWZPkPz6SAs6dx.jpg"
+    },
+    {
+      "rank": 196,
       "id": 137,
       "title": "День сурка",
       "release_date": "1993",
@@ -1554,23 +1562,7 @@
       "poster_path": "/yo91LPlSzskGGNo273us7ScuKIH.jpg"
     },
     {
-      "rank": 196,
-      "id": 650076,
-      "title": "Белый снег",
-      "release_date": "2021",
-      "vote_average": 8.138,
-      "poster_path": "/vDcAdadkXOtcCxWZPkPz6SAs6dx.jpg"
-    },
-    {
       "rank": 197,
-      "id": 1286656,
-      "title": "Рокки — это я",
-      "release_date": "2026",
-      "vote_average": 8.138,
-      "poster_path": "/2N6IdO7ZGWm8sjyCOxaP36kd4ov.jpg"
-    },
-    {
-      "rank": 198,
       "id": 1891,
       "title": "Звёздные войны: Эпизод 5 – Империя наносит ответный удар",
       "release_date": "1980",
@@ -1578,7 +1570,7 @@
       "poster_path": "/jgcqwDwTVdO5PcbghbYUaKlTI6t.jpg"
     },
     {
-      "rank": 199,
+      "rank": 198,
       "id": 359940,
       "title": "Три билборда на границе Эббинга, Миссури",
       "release_date": "2017",
@@ -1586,7 +1578,7 @@
       "poster_path": "/5tZM8zzV5Y0qAiTaxpOK5mpY8kf.jpg"
     },
     {
-      "rank": 200,
+      "rank": 199,
       "id": 769,
       "title": "Славные парни",
       "release_date": "1990",
@@ -1594,7 +1586,7 @@
       "poster_path": "/iwsizLcFhPvmcq33IC4p2xO1gVB.jpg"
     },
     {
-      "rank": 201,
+      "rank": 200,
       "id": 299536,
       "title": "Мстители: Война бесконечности",
       "release_date": "2018",
@@ -1602,7 +1594,7 @@
       "poster_path": "/c6RSGB6O0RaaHG3JGLq8lnUJSBC.jpg"
     },
     {
-      "rank": 202,
+      "rank": 201,
       "id": 1895,
       "title": "Звёздные войны: Эпизод 3 – Месть ситхов",
       "release_date": "2005",
@@ -1610,7 +1602,7 @@
       "poster_path": "/lzwn2MMlUybAoV5G2tbjJo6dGeg.jpg"
     },
     {
-      "rank": 203,
+      "rank": 202,
       "id": 524,
       "title": "Казино",
       "release_date": "1995",
@@ -1618,12 +1610,20 @@
       "poster_path": "/jy8z9RQfFzSefogT5U2UbRV4uF1.jpg"
     },
     {
-      "rank": 204,
+      "rank": 203,
       "id": 1304434,
       "title": "Маленькие демоны путешествуют на Запад",
       "release_date": "2025",
       "vote_average": 8.129,
       "poster_path": "/yI11Xi7ciXsbWcnob0MJVSbLYlM.jpg"
+    },
+    {
+      "rank": 204,
+      "id": 1286656,
+      "title": "Рокки — это я",
+      "release_date": "2026",
+      "vote_average": 8.129,
+      "poster_path": "/2N6IdO7ZGWm8sjyCOxaP36kd4ov.jpg"
     },
     {
       "rank": 205,
@@ -1734,7 +1734,7 @@
       "id": 50348,
       "title": "Линкольн для адвоката",
       "release_date": "2011",
-      "vote_average": 8.106,
+      "vote_average": 8.107,
       "poster_path": "/AbrSHgbDxCXSVOkwlFW9JaMKOVq.jpg"
     },
     {
@@ -1755,19 +1755,19 @@
     },
     {
       "rank": 221,
-      "id": 1398,
-      "title": "Сталкер",
-      "release_date": "1980",
-      "vote_average": 8.099,
-      "poster_path": "/mzJxTxIODATNaYUwyJ2C2XPkhXW.jpg"
-    },
-    {
-      "rank": 222,
       "id": 1016683,
       "title": "Земмельвейс",
       "release_date": "2023",
       "vote_average": 8.098,
       "poster_path": "/eKJoVHHkKhZpY38B032seACMbYf.jpg"
+    },
+    {
+      "rank": 222,
+      "id": 1398,
+      "title": "Сталкер",
+      "release_date": "1980",
+      "vote_average": 8.098,
+      "poster_path": "/mzJxTxIODATNaYUwyJ2C2XPkhXW.jpg"
     },
     {
       "rank": 223,
@@ -2019,14 +2019,6 @@
     },
     {
       "rank": 254,
-      "id": 83614,
-      "title": "Ты у меня одна",
-      "release_date": "1993",
-      "vote_average": 8.063,
-      "poster_path": "/uqJCiwLNLU56z2Zygf8o2CbXu8L.jpg"
-    },
-    {
-      "rank": 255,
       "id": 679,
       "title": "Чужие",
       "release_date": "1986",
@@ -2034,12 +2026,20 @@
       "poster_path": "/sSCmIDZ2EO1oLa8QMq6dL8kNFKq.jpg"
     },
     {
-      "rank": 256,
+      "rank": 255,
       "id": 416144,
       "title": "Отель Мумбаи: Противостояние",
       "release_date": "2018",
       "vote_average": 8.062,
       "poster_path": "/uHkBs4YqonjwAXEmZ6KK6C2XnXm.jpg"
+    },
+    {
+      "rank": 256,
+      "id": 83614,
+      "title": "Ты у меня одна",
+      "release_date": "1993",
+      "vote_average": 8.062,
+      "poster_path": "/uqJCiwLNLU56z2Zygf8o2CbXu8L.jpg"
     },
     {
       "rank": 257,
@@ -2067,19 +2067,19 @@
     },
     {
       "rank": 260,
-      "id": 1365378,
-      "title": "Мечтать не вредно",
-      "release_date": "2026",
-      "vote_average": 8.057,
-      "poster_path": "/coEalVHfqwcoRHDG141eBhR0yI1.jpg"
-    },
-    {
-      "rank": 261,
       "id": 44560,
       "title": "Землетрясение",
       "release_date": "2010",
       "vote_average": 8.057,
       "poster_path": "/bkxYSu9VpjoROMwYzClBiQPqUDq.jpg"
+    },
+    {
+      "rank": 261,
+      "id": 1365378,
+      "title": "Мечтать не вредно",
+      "release_date": "2026",
+      "vote_average": 8.055,
+      "poster_path": "/coEalVHfqwcoRHDG141eBhR0yI1.jpg"
     },
     {
       "rank": 262,
@@ -2238,7 +2238,7 @@
       "id": 80278,
       "title": "Невозможное",
       "release_date": "2012",
-      "vote_average": 8.036,
+      "vote_average": 8.035,
       "poster_path": "/gfTF3DpPwr9HEwjd4NG4SZAPAeI.jpg"
     },
     {
@@ -2246,7 +2246,7 @@
       "id": 71186,
       "title": "Ворошиловский стрелок",
       "release_date": "2000",
-      "vote_average": 8.033,
+      "vote_average": 8.034,
       "poster_path": "/rJKz1SYxZe3CRXqSQ1HZHRlmGKd.jpg"
     },
     {
@@ -2371,19 +2371,19 @@
     },
     {
       "rank": 298,
-      "id": 1659823,
-      "title": "Мошенники",
-      "release_date": "2026",
-      "vote_average": 8.008,
-      "poster_path": "/aZkIP2NLDKUBMx6BoxXoGbOSqsd.jpg"
-    },
-    {
-      "rank": 299,
       "id": 598,
       "title": "Город бога",
       "release_date": "2002",
       "vote_average": 8.008,
       "poster_path": "/xUM7xcRNuWFAtwK8mYRWcqQNwKe.jpg"
+    },
+    {
+      "rank": 299,
+      "id": 1659823,
+      "title": "Мошенники",
+      "release_date": "2026",
+      "vote_average": 8.006,
+      "poster_path": "/aZkIP2NLDKUBMx6BoxXoGbOSqsd.jpg"
     },
     {
       "rank": 300,
@@ -2414,7 +2414,7 @@
       "id": 615,
       "title": "Страсти Христовы",
       "release_date": "2004",
-      "vote_average": 7.997,
+      "vote_average": 7.998,
       "poster_path": "/zsgY5hAjgJ9Xkx7I8j7WrAoNTxs.jpg"
     },
     {
@@ -2491,19 +2491,19 @@
     },
     {
       "rank": 313,
-      "id": 936075,
-      "title": "Майкл",
-      "release_date": "2026",
-      "vote_average": 7.983,
-      "poster_path": "/AsPFMI3PhgCsraMq7RmMJwFQh2b.jpg"
-    },
-    {
-      "rank": 314,
       "id": 1894,
       "title": "Звёздные войны: Эпизод 2 – Атака клонов",
       "release_date": "2002",
       "vote_average": 7.983,
       "poster_path": "/zirQkwApjZqys20hwnqTHR3XEU1.jpg"
+    },
+    {
+      "rank": 314,
+      "id": 936075,
+      "title": "Майкл",
+      "release_date": "2026",
+      "vote_average": 7.982,
+      "poster_path": "/AsPFMI3PhgCsraMq7RmMJwFQh2b.jpg"
     },
     {
       "rank": 315,
@@ -2523,19 +2523,19 @@
     },
     {
       "rank": 317,
-      "id": 46187,
-      "title": "Вор",
-      "release_date": "1997",
-      "vote_average": 7.98,
-      "poster_path": "/6gKs8lrNKRlnuGhOFSFm2EiZWSK.jpg"
-    },
-    {
-      "rank": 318,
       "id": 1368337,
       "title": "Одиссея",
       "release_date": "2026",
       "vote_average": 7.979,
       "poster_path": "/n7NR7SH7CyiiF70yN96r3d1jWr0.jpg"
+    },
+    {
+      "rank": 318,
+      "id": 46187,
+      "title": "Вор",
+      "release_date": "1997",
+      "vote_average": 7.979,
+      "poster_path": "/6gKs8lrNKRlnuGhOFSFm2EiZWSK.jpg"
     },
     {
       "rank": 319,
@@ -2558,7 +2558,7 @@
       "id": 76203,
       "title": "12 лет рабства",
       "release_date": "2013",
-      "vote_average": 7.97,
+      "vote_average": 7.971,
       "poster_path": "/qBY5A6iX3BtTEBIYGUdKm373pxH.jpg"
     },
     {
@@ -2747,19 +2747,19 @@
     },
     {
       "rank": 345,
+      "id": 293863,
+      "title": "Век Адалин",
+      "release_date": "2015",
+      "vote_average": 7.931,
+      "poster_path": "/eOWf8GmxjDX5vpPWHnrbQSXmv03.jpg"
+    },
+    {
+      "rank": 346,
       "id": 14202,
       "title": "Разрисованная вуаль",
       "release_date": "2006",
       "vote_average": 7.931,
       "poster_path": "/8dMxpFjyKpZcoShppnbIQ3pkImI.jpg"
-    },
-    {
-      "rank": 346,
-      "id": 293863,
-      "title": "Век Адалин",
-      "release_date": "2015",
-      "vote_average": 7.93,
-      "poster_path": "/eOWf8GmxjDX5vpPWHnrbQSXmv03.jpg"
     },
     {
       "rank": 347,
@@ -2878,7 +2878,7 @@
       "id": 149,
       "title": "Акира",
       "release_date": "1988",
-      "vote_average": 7.903,
+      "vote_average": 7.902,
       "poster_path": "/T37u3QdoPlVDzO9G91nzCwBfVs.jpg"
     },
     {
@@ -2987,6 +2987,14 @@
     },
     {
       "rank": 375,
+      "id": 143056,
+      "title": "Сирота казанская",
+      "release_date": "1997",
+      "vote_average": 7.878,
+      "poster_path": "/eTnV12xH9Vu7M2ACEnyeqXzP9Rh.jpg"
+    },
+    {
+      "rank": 376,
       "id": 18785,
       "title": "Мальчишник в Вегасе",
       "release_date": "2009",
@@ -2994,20 +3002,12 @@
       "poster_path": "/eqfuqXcv0MlbnzihcfsTaTGMbd.jpg"
     },
     {
-      "rank": 376,
+      "rank": 377,
       "id": 3933,
       "title": "Труп невесты",
       "release_date": "2005",
       "vote_average": 7.877,
       "poster_path": "/hTTajiDO6URIyB43ffVhaHgYvE3.jpg"
-    },
-    {
-      "rank": 377,
-      "id": 143056,
-      "title": "Сирота казанская",
-      "release_date": "1997",
-      "vote_average": 7.877,
-      "poster_path": "/eTnV12xH9Vu7M2ACEnyeqXzP9Rh.jpg"
     },
     {
       "rank": 378,
@@ -3086,7 +3086,7 @@
       "id": 576920,
       "title": "Серебряные коньки",
       "release_date": "2020",
-      "vote_average": 7.861,
+      "vote_average": 7.862,
       "poster_path": "/zD6aX771IeXmrwpUYbNDNhWDn0u.jpg"
     },
     {
@@ -3158,7 +3158,7 @@
       "id": 11190,
       "title": "Возвращение",
       "release_date": "2003",
-      "vote_average": 7.852,
+      "vote_average": 7.851,
       "poster_path": "/qE6vQOOiHfNNdz3bjpzO11QNnPP.jpg"
     },
     {
@@ -3211,19 +3211,19 @@
     },
     {
       "rank": 403,
-      "id": 176,
-      "title": "Пила: Игра на выживание",
-      "release_date": "2004",
-      "vote_average": 7.836,
-      "poster_path": "/4HLJ7BtVqrjMybpvkKErPbuwX3d.jpg"
-    },
-    {
-      "rank": 404,
       "id": 1871,
       "title": "Фантомас",
       "release_date": "1964",
       "vote_average": 7.836,
       "poster_path": "/hEiwyBLa4G2hOXrOcyWPHZ6S9y8.jpg"
+    },
+    {
+      "rank": 404,
+      "id": 176,
+      "title": "Пила: Игра на выживание",
+      "release_date": "2004",
+      "vote_average": 7.835,
+      "poster_path": "/4HLJ7BtVqrjMybpvkKErPbuwX3d.jpg"
     },
     {
       "rank": 405,
@@ -3238,7 +3238,7 @@
       "id": 3981,
       "title": "Чего хотят женщины",
       "release_date": "2000",
-      "vote_average": 7.834,
+      "vote_average": 7.835,
       "poster_path": "/uWtrsJr7ahv6jP6Qg5e1wp5Tu2f.jpg"
     },
     {
@@ -3342,7 +3342,7 @@
       "id": 1330021,
       "title": "Необычайно умные создания",
       "release_date": "2026",
-      "vote_average": 7.813,
+      "vote_average": 7.812,
       "poster_path": "/3odwuuWv6v7RQpI4GtJdxDVlice.jpg"
     },
     {
@@ -3579,19 +3579,19 @@
     },
     {
       "rank": 449,
+      "id": 77016,
+      "title": "Патруль",
+      "release_date": "2012",
+      "vote_average": 7.75,
+      "poster_path": "/nkMYQCrr7Yt9xVFU70O1gCa1iLZ.jpg"
+    },
+    {
+      "rank": 450,
       "id": 78,
       "title": "Бегущий по лезвию",
       "release_date": "1982",
       "vote_average": 7.75,
       "poster_path": "/bX3uwQhyiSr6J5C30aGgdDMuSWt.jpg"
-    },
-    {
-      "rank": 450,
-      "id": 77016,
-      "title": "Патруль",
-      "release_date": "2012",
-      "vote_average": 7.749,
-      "poster_path": "/nkMYQCrr7Yt9xVFU70O1gCa1iLZ.jpg"
     },
     {
       "rank": 451,
@@ -3614,7 +3614,7 @@
       "id": 11329,
       "title": "Вердикт за деньги",
       "release_date": "2003",
-      "vote_average": 7.747,
+      "vote_average": 7.748,
       "poster_path": "/plTApLHz2cYSN7irVqMMkfOxrdz.jpg"
     },
     {
@@ -3627,6 +3627,14 @@
     },
     {
       "rank": 455,
+      "id": 579647,
+      "title": "Один вдох",
+      "release_date": "2020",
+      "vote_average": 7.744,
+      "poster_path": "/jIE6o0qACO0o7XeZOwyJX3h5hUN.jpg"
+    },
+    {
+      "rank": 456,
       "id": 24,
       "title": "Убить Билла",
       "release_date": "2003",
@@ -3634,19 +3642,11 @@
       "poster_path": "/gCvzDc8mp4CA2C238fFomNSKHST.jpg"
     },
     {
-      "rank": 456,
-      "id": 579647,
-      "title": "Один вдох",
-      "release_date": "2020",
-      "vote_average": 7.743,
-      "poster_path": "/jIE6o0qACO0o7XeZOwyJX3h5hUN.jpg"
-    },
-    {
       "rank": 457,
       "id": 79580,
       "title": "Дом",
       "release_date": "2011",
-      "vote_average": 7.742,
+      "vote_average": 7.741,
       "poster_path": "/iSnRfGxEeX9O2rTHcWn38qR5D1F.jpg"
     },
     {
@@ -3854,7 +3854,7 @@
       "id": 20882,
       "title": "Особенности национальной рыбалки",
       "release_date": "2006",
-      "vote_average": 7.653,
+      "vote_average": 7.654,
       "poster_path": "/7zHuIitFhPOLh24pTfGfwxAetli.jpg"
     },
     {
@@ -3894,7 +3894,7 @@
       "id": 97666,
       "title": "Ширли-мырли",
       "release_date": "1995",
-      "vote_average": 7.639,
+      "vote_average": 7.64,
       "poster_path": "/aboB73RjkfM3oqxTad0lF9JRLGw.jpg"
     },
     {
@@ -4000,7 +4000,7 @@
       "id": 157242,
       "title": "Святой Паисий. Из Фарасы на небеса",
       "first_air_date": "2022",
-      "vote_average": 9.362,
+      "vote_average": 9.364,
       "poster_path": "/dbVxUskFXYEgxuxthrrmvDxZkaj.jpg"
     },
     {
@@ -4024,7 +4024,7 @@
       "id": 220542,
       "title": "Монолог фармацевта",
       "first_air_date": "2023",
-      "vote_average": 9.079,
+      "vote_average": 9.08,
       "poster_path": "/7ABzbWhBzp4YjkXziGl77HmPa1h.jpg"
     },
     {
@@ -4040,7 +4040,7 @@
       "id": 228429,
       "title": "Боевой континент 2: Непревзойдённый клан Тан",
       "first_air_date": "2023",
-      "vote_average": 9.024,
+      "vote_average": 9.023,
       "poster_path": "/y4anZOnHEJCYKvlS6cx7vd18hiQ.jpg"
     },
     {
@@ -4048,7 +4048,7 @@
       "id": 42779,
       "title": "Семнадцать мгновений весны",
       "first_air_date": "1973",
-      "vote_average": 9.021,
+      "vote_average": 9.022,
       "poster_path": "/sthe29vwA5HCql06b1aKjA6V4P4.jpg"
     },
     {
@@ -4072,7 +4072,7 @@
       "id": 198182,
       "title": "Трон, отмеченный Богом",
       "first_air_date": "2022",
-      "vote_average": 8.96,
+      "vote_average": 8.961,
       "poster_path": "/gLFbEUyM0reFy688JkNu0yxs3pj.jpg"
     },
     {
@@ -4104,7 +4104,7 @@
       "id": 90761,
       "title": "Неукротимый: Повелитель Чэньцин",
       "first_air_date": "2019",
-      "vote_average": 8.913,
+      "vote_average": 8.914,
       "poster_path": "/4Qvg9eXsuVg8qEUKIxu4f52Ipua.jpg"
     },
     {
@@ -4136,7 +4136,7 @@
       "id": 207197,
       "title": "История дворца Куньнин",
       "first_air_date": "2023",
-      "vote_average": 8.879,
+      "vote_average": 8.878,
       "poster_path": "/ukA8yWzniOl9CKxq3xELupfhXq4.jpg"
     },
     {
@@ -4149,26 +4149,26 @@
     },
     {
       "rank": 20,
-      "id": 212204,
-      "title": "Мерцающий арбуз",
-      "first_air_date": "2023",
-      "vote_average": 8.848,
-      "poster_path": "/cGVltF4TbcoG3LOBPLHR67YxPwZ.jpg"
-    },
-    {
-      "rank": 21,
       "id": 19885,
       "title": "Шерлок",
       "first_air_date": "2010",
-      "vote_average": 8.848,
+      "vote_average": 8.849,
       "poster_path": "/j1OzoewUK3fA7bjMX8oB1mwyG1P.jpg"
+    },
+    {
+      "rank": 21,
+      "id": 212204,
+      "title": "Мерцающий арбуз",
+      "first_air_date": "2023",
+      "vote_average": 8.847,
+      "poster_path": "/cGVltF4TbcoG3LOBPLHR67YxPwZ.jpg"
     },
     {
       "rank": 22,
       "id": 54454,
       "title": "Вечный зов",
       "first_air_date": "1976",
-      "vote_average": 8.836,
+      "vote_average": 8.837,
       "poster_path": "/cWFbh63Mrw5OYHsPjeR4ijRH6HB.jpg"
     },
     {
@@ -4189,19 +4189,19 @@
     },
     {
       "rank": 25,
-      "id": 39390,
-      "title": "Как назвать эту любовь?",
-      "first_air_date": "2011",
-      "vote_average": 8.808,
-      "poster_path": "/bAHnfeAz4yF3SpZdVSOVMUEjMSP.jpg"
-    },
-    {
-      "rank": 26,
       "id": 40424,
       "title": "Инициал Ди: Стадия первая",
       "first_air_date": "1998",
       "vote_average": 8.806,
       "poster_path": "/2V5uAABkoS14iyTRxFcr7HY4CKm.jpg"
+    },
+    {
+      "rank": 26,
+      "id": 39390,
+      "title": "Как назвать эту любовь?",
+      "first_air_date": "2011",
+      "vote_average": 8.805,
+      "poster_path": "/bAHnfeAz4yF3SpZdVSOVMUEjMSP.jpg"
     },
     {
       "rank": 27,
@@ -4224,7 +4224,7 @@
       "id": 71728,
       "title": "Детство Шелдона",
       "first_air_date": "2017",
-      "vote_average": 8.792,
+      "vote_average": 8.791,
       "poster_path": "/9bZR5H7LrEo4i9gYoKvUhvcfr1y.jpg"
     },
     {
@@ -4248,24 +4248,24 @@
       "id": 79481,
       "title": "Расколотая битвой синева небес",
       "first_air_date": "2017",
-      "vote_average": 8.745,
+      "vote_average": 8.746,
       "poster_path": "/9AmbICSQ6fNjbJSCJXdn3HdadKs.jpg"
     },
     {
       "rank": 33,
-      "id": 87108,
-      "title": "Чернобыль",
-      "first_air_date": "2019",
-      "vote_average": 8.741,
-      "poster_path": "/qhzSVp06AGGcziMoibInZ5PY0Eg.jpg"
-    },
-    {
-      "rank": 34,
       "id": 209867,
       "title": "Фрирен, провожающая в последний путь",
       "first_air_date": "2023",
       "vote_average": 8.741,
       "poster_path": "/bxWVzZ6oq5SdUBOcG74IavUlHGd.jpg"
+    },
+    {
+      "rank": 34,
+      "id": 87108,
+      "title": "Чернобыль",
+      "first_air_date": "2019",
+      "vote_average": 8.74,
+      "poster_path": "/qhzSVp06AGGcziMoibInZ5PY0Eg.jpg"
     },
     {
       "rank": 35,
@@ -4280,7 +4280,7 @@
       "id": 1429,
       "title": "Атака титанов",
       "first_air_date": "2013",
-      "vote_average": 8.733,
+      "vote_average": 8.734,
       "poster_path": "/9whSxgqSW7dPIIMJyM4WG3BYVo7.jpg"
     },
     {
@@ -4317,6 +4317,14 @@
     },
     {
       "rank": 41,
+      "id": 86162,
+      "title": "Битва за Москву",
+      "first_air_date": "1985",
+      "vote_average": 8.704,
+      "poster_path": null
+    },
+    {
+      "rank": 42,
       "id": 92967,
       "title": "Чудо-доктор",
       "first_air_date": "2019",
@@ -4324,7 +4332,7 @@
       "poster_path": "/31A8JP725UoCZgLtzU2dwxVgGjt.jpg"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "id": 210733,
       "title": "Скрытая любовь",
       "first_air_date": "2023",
@@ -4332,18 +4340,10 @@
       "poster_path": "/aMyypY2MhgXeYAuwUXPFH49MkOb.jpg"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "id": 312823,
       "title": "Вечная воля",
       "first_air_date": "2020",
-      "vote_average": 8.703,
-      "poster_path": null
-    },
-    {
-      "rank": 44,
-      "id": 86162,
-      "title": "Битва за Москву",
-      "first_air_date": "1985",
       "vote_average": 8.703,
       "poster_path": null
     },
@@ -4368,7 +4368,7 @@
       "id": 292079,
       "title": "Metal Family",
       "first_air_date": "2018",
-      "vote_average": 8.692,
+      "vote_average": 8.693,
       "poster_path": "/caIrYM6PM2QcQODMEGuDrEcv7id.jpg"
     },
     {
@@ -4424,7 +4424,7 @@
       "id": 74823,
       "title": "Чукур",
       "first_air_date": "2017",
-      "vote_average": 8.649,
+      "vote_average": 8.65,
       "poster_path": "/9FuoTvKSiMZzySfDMVBATI75UVu.jpg"
     },
     {
@@ -4453,14 +4453,6 @@
     },
     {
       "rank": 58,
-      "id": 238841,
-      "title": "Герой внутри",
-      "first_air_date": "2023",
-      "vote_average": 8.636,
-      "poster_path": "/rKMsIvqGYN8vs6AzOVdW6yejtHm.jpg"
-    },
-    {
-      "rank": 59,
       "id": 108261,
       "title": "Королева Чорин",
       "first_air_date": "2020",
@@ -4468,12 +4460,20 @@
       "poster_path": "/hW5HIBKFQJfqae0T3uOfjyKHGaI.jpg"
     },
     {
-      "rank": 60,
+      "rank": 59,
       "id": 1418,
       "title": "Теория большого взрыва",
       "first_air_date": "2007",
       "vote_average": 8.633,
       "poster_path": "/8bMqIo5IXcqboKuVm8SbFAJLsQa.jpg"
+    },
+    {
+      "rank": 60,
+      "id": 238841,
+      "title": "Герой внутри",
+      "first_air_date": "2023",
+      "vote_average": 8.623,
+      "poster_path": "/rKMsIvqGYN8vs6AzOVdW6yejtHm.jpg"
     },
     {
       "rank": 61,
@@ -4485,19 +4485,19 @@
     },
     {
       "rank": 62,
-      "id": 223911,
-      "title": "Противостояние святого",
-      "first_air_date": "2023",
-      "vote_average": 8.618,
-      "poster_path": "/zlJ4dqSnoraUSB821BZEGUcveP9.jpg"
-    },
-    {
-      "rank": 63,
       "id": 57243,
       "title": "Доктор Кто",
       "first_air_date": "2005",
       "vote_average": 8.617,
       "poster_path": "/4yAIKCTUumob1Xx38yuW1U9IbJe.jpg"
+    },
+    {
+      "rank": 63,
+      "id": 223911,
+      "title": "Противостояние святого",
+      "first_air_date": "2023",
+      "vote_average": 8.616,
+      "poster_path": "/zlJ4dqSnoraUSB821BZEGUcveP9.jpg"
     },
     {
       "rank": 64,
@@ -4584,7 +4584,7 @@
       "id": 276161,
       "title": "Пусть послужит вам уроком",
       "first_air_date": "2026",
-      "vote_average": 8.594,
+      "vote_average": 8.593,
       "poster_path": "/k5XFkspikw2fGcXZ1GwbTRhzJHy.jpg"
     },
     {
@@ -4592,7 +4592,7 @@
       "id": 237565,
       "title": "Семья по выбору",
       "first_air_date": "2024",
-      "vote_average": 8.59,
+      "vote_average": 8.589,
       "poster_path": "/pPcjbfmshE058HIItmTKiqOEDLk.jpg"
     },
     {
@@ -4600,24 +4600,24 @@
       "id": 203737,
       "title": "Звездное дитя",
       "first_air_date": "2023",
-      "vote_average": 8.583,
+      "vote_average": 8.585,
       "poster_path": "/nFR6uUdk6hDWhgTZ8bgFfOYeS6X.jpg"
     },
     {
       "rank": 77,
+      "id": 153268,
+      "title": "Академия сверхъестественного",
+      "first_air_date": "2022",
+      "vote_average": 8.583,
+      "poster_path": "/shSEWPTCd736XzbuJ3kw1QfUVsq.jpg"
+    },
+    {
+      "rank": 78,
       "id": 61148,
       "title": "Императрица Ки",
       "first_air_date": "2013",
       "vote_average": 8.583,
       "poster_path": "/cH9PMmBkhtVMlCdi8fgvMqekNKi.jpg"
-    },
-    {
-      "rank": 78,
-      "id": 153268,
-      "title": "Академия сверхъестественного",
-      "first_air_date": "2022",
-      "vote_average": 8.582,
-      "poster_path": "/shSEWPTCd736XzbuJ3kw1QfUVsq.jpg"
     },
     {
       "rank": 79,
@@ -4632,7 +4632,7 @@
       "id": 130368,
       "title": "Любовь между феей и дьяволом",
       "first_air_date": "2022",
-      "vote_average": 8.573,
+      "vote_average": 8.572,
       "poster_path": "/1R0xjS3Dl1acUgPQVRWSkwN1ZrN.jpg"
     },
     {
@@ -4656,19 +4656,11 @@
       "id": 137206,
       "title": "Светлый пепел луны",
       "first_air_date": "2023",
-      "vote_average": 8.566,
+      "vote_average": 8.565,
       "poster_path": "/xPyyJtt0HZ3TTWkVsHrwRUx6n3P.jpg"
     },
     {
       "rank": 84,
-      "id": 154526,
-      "title": "MF Призрак",
-      "first_air_date": "2023",
-      "vote_average": 8.565,
-      "poster_path": "/pL43PbwXBiH6azUKioJzcKaZxFC.jpg"
-    },
-    {
-      "rank": 85,
       "id": 152471,
       "title": "Призрачный доктор",
       "first_air_date": "2022",
@@ -4676,12 +4668,20 @@
       "poster_path": "/yOKxLI3FaasdBw4zbkskp2udH1c.jpg"
     },
     {
-      "rank": 86,
+      "rank": 85,
       "id": 85114,
       "title": "Щит и меч",
       "first_air_date": "1968",
       "vote_average": 8.565,
       "poster_path": null
+    },
+    {
+      "rank": 86,
+      "id": 154526,
+      "title": "MF Призрак",
+      "first_air_date": "2023",
+      "vote_average": 8.563,
+      "poster_path": "/pL43PbwXBiH6azUKioJzcKaZxFC.jpg"
     },
     {
       "rank": 87,
@@ -4725,19 +4725,19 @@
     },
     {
       "rank": 92,
-      "id": 106227,
-      "title": "Кроссфаер",
-      "first_air_date": "2020",
-      "vote_average": 8.556,
-      "poster_path": "/ccEaOQP2bV4OSKZgHKk21af6FJz.jpg"
-    },
-    {
-      "rank": 93,
       "id": 128023,
       "title": "Джейд Армор и нефритовый браслет",
       "first_air_date": "2024",
-      "vote_average": 8.555,
+      "vote_average": 8.556,
       "poster_path": "/xV4pOs8HaaixvOegnnlS3U604xk.jpg"
+    },
+    {
+      "rank": 93,
+      "id": 106227,
+      "title": "Кроссфаер",
+      "first_air_date": "2020",
+      "vote_average": 8.555,
+      "poster_path": "/ccEaOQP2bV4OSKZgHKk21af6FJz.jpg"
     },
     {
       "rank": 94,
@@ -4765,19 +4765,19 @@
     },
     {
       "rank": 97,
-      "id": 196950,
-      "title": "Ателье колдовских колпаков",
-      "first_air_date": "2026",
-      "vote_average": 8.547,
-      "poster_path": "/f2IDbZMzplrunH8DKXMhqL7uVvA.jpg"
-    },
-    {
-      "rank": 98,
       "id": 13916,
       "title": "Тетрадь смерти",
       "first_air_date": "2006",
       "vote_average": 8.547,
       "poster_path": "/yzTD7P7dmZRxAQjoNxC1GxOLRiH.jpg"
+    },
+    {
+      "rank": 98,
+      "id": 196950,
+      "title": "Ателье колдовских колпаков",
+      "first_air_date": "2026",
+      "vote_average": 8.546,
+      "poster_path": "/f2IDbZMzplrunH8DKXMhqL7uVvA.jpg"
     },
     {
       "rank": 99,
@@ -4808,7 +4808,7 @@
       "id": 131041,
       "title": "Синяя тюрьма: Блю Лок",
       "first_air_date": "2022",
-      "vote_average": 8.543,
+      "vote_average": 8.541,
       "poster_path": "/wi3ddolc0BjqNDSKbrnrxESB1zl.jpg"
     },
     {
@@ -4829,19 +4829,19 @@
     },
     {
       "rank": 105,
-      "id": 228547,
-      "title": "Лечу тебе навстречу",
-      "first_air_date": "2023",
-      "vote_average": 8.534,
-      "poster_path": "/oey2EFzZscF43SMDJ8GunD2P8u9.jpg"
-    },
-    {
-      "rank": 106,
       "id": 33907,
       "title": "Аббатство Даунтон",
       "first_air_date": "2010",
       "vote_average": 8.534,
       "poster_path": "/wTynUmuCh4ttvblV6CH0Efui1Wk.jpg"
+    },
+    {
+      "rank": 106,
+      "id": 228547,
+      "title": "Лечу тебе навстречу",
+      "first_air_date": "2023",
+      "vote_average": 8.533,
+      "poster_path": "/oey2EFzZscF43SMDJ8GunD2P8u9.jpg"
     },
     {
       "rank": 107,
@@ -4856,7 +4856,7 @@
       "id": 220019,
       "title": "Раневская",
       "first_air_date": "2023",
-      "vote_average": 8.528,
+      "vote_average": 8.527,
       "poster_path": "/1DAQ2FJ2Tw3iyaj8TqMEjK7skN8.jpg"
     },
     {
@@ -4880,7 +4880,7 @@
       "id": 82684,
       "title": "О моём перерождении в слизь",
       "first_air_date": "2018",
-      "vote_average": 8.517,
+      "vote_average": 8.516,
       "poster_path": "/dyvUkf3bFFd0tC2yJCJ6rUgeZRO.jpg"
     },
     {
@@ -4896,7 +4896,7 @@
       "id": 100869,
       "title": "Вариант «Омега»",
       "first_air_date": "1975",
-      "vote_average": 8.515,
+      "vote_average": 8.516,
       "poster_path": "/7GvmX9paObDfIKI08OlOGKWAIPz.jpg"
     },
     {
@@ -4912,7 +4912,7 @@
       "id": 88803,
       "title": "Сага о Винланде",
       "first_air_date": "2019",
-      "vote_average": 8.51,
+      "vote_average": 8.508,
       "poster_path": "/aFJf2FeSFSGGBFUm4L97tUw1nQe.jpg"
     },
     {
@@ -4936,7 +4936,7 @@
       "id": 195339,
       "title": "Пантеон",
       "first_air_date": "2022",
-      "vote_average": 8.505,
+      "vote_average": 8.504,
       "poster_path": "/mp6XyE21H8YnU9weXzwnnrVnnBG.jpg"
     },
     {
@@ -4952,11 +4952,19 @@
       "id": 83801,
       "title": "Годунов",
       "first_air_date": "2018",
-      "vote_average": 8.498,
+      "vote_average": 8.497,
       "poster_path": "/6OJlKiv1O77fIIknd7giMOcY0DI.jpg"
     },
     {
       "rank": 121,
+      "id": 96185,
+      "title": "Долгая дорога в дюнах",
+      "first_air_date": "1982",
+      "vote_average": 8.497,
+      "poster_path": "/u0nIwSTcjW0Fe0ChGmZJ1T1vFYQ.jpg"
+    },
+    {
+      "rank": 122,
       "id": 44210,
       "title": "12 стульев",
       "first_air_date": "1977",
@@ -4964,7 +4972,7 @@
       "poster_path": "/yB4x1IFqEIgdGdpigGuPtIhTHrP.jpg"
     },
     {
-      "rank": 122,
+      "rank": 123,
       "id": 238680,
       "title": "В погоне за Луной",
       "first_air_date": "2025",
@@ -4972,19 +4980,11 @@
       "poster_path": "/iqpx1AkLR5Sjb3uifRirKwkJAlw.jpg"
     },
     {
-      "rank": 123,
-      "id": 96185,
-      "title": "Долгая дорога в дюнах",
-      "first_air_date": "1982",
-      "vote_average": 8.493,
-      "poster_path": "/u0nIwSTcjW0Fe0ChGmZJ1T1vFYQ.jpg"
-    },
-    {
       "rank": 124,
       "id": 65143,
       "title": "Потомки солнца",
       "first_air_date": "2016",
-      "vote_average": 8.491,
+      "vote_average": 8.49,
       "poster_path": "/oftJqc7t6TULfpRVlWz0DJwHYj1.jpg"
     },
     {
@@ -5016,7 +5016,7 @@
       "id": 95486,
       "title": "Киберкраш: Влюбиться в твою улыбку",
       "first_air_date": "2021",
-      "vote_average": 8.485,
+      "vote_average": 8.486,
       "poster_path": "/hgQqIFZkaEsPI6necrPq1fQreYr.jpg"
     },
     {
@@ -5045,19 +5045,19 @@
     },
     {
       "rank": 132,
+      "id": 43035,
+      "title": "ТАСС уполномочен заявить…",
+      "first_air_date": "1984",
+      "vote_average": 8.48,
+      "poster_path": "/yhRYNexHKSVAzyjtogLIsXPJpFj.jpg"
+    },
+    {
+      "rank": 133,
       "id": 1438,
       "title": "Прослушка",
       "first_air_date": "2002",
       "vote_average": 8.479,
       "poster_path": "/aoy6XphJtLvCfVmLFqBLaR56BAW.jpg"
-    },
-    {
-      "rank": 133,
-      "id": 43035,
-      "title": "ТАСС уполномочен заявить…",
-      "first_air_date": "1984",
-      "vote_average": 8.479,
-      "poster_path": "/yhRYNexHKSVAzyjtogLIsXPJpFj.jpg"
     },
     {
       "rank": 134,
@@ -5080,19 +5080,11 @@
       "id": 80884,
       "title": "Удушающая сладость, заиндевелый пепел",
       "first_air_date": "2018",
-      "vote_average": 8.475,
+      "vote_average": 8.474,
       "poster_path": "/kfQC5f3ggbvQg7wIPSmy5Y5SzY2.jpg"
     },
     {
       "rank": 137,
-      "id": 46648,
-      "title": "Настоящий детектив",
-      "first_air_date": "2014",
-      "vote_average": 8.47,
-      "poster_path": "/1p60ehq2diow72QQC8pyppfexky.jpg"
-    },
-    {
-      "rank": 138,
       "id": 37854,
       "title": "Ван-Пис",
       "first_air_date": "1999",
@@ -5100,20 +5092,28 @@
       "poster_path": "/osRT8GsND3PfhvevsS5DK9px0LI.jpg"
     },
     {
-      "rank": 139,
-      "id": 85843,
-      "title": "Задержи этот звук: Звуки жизни",
-      "first_air_date": "2019",
+      "rank": 138,
+      "id": 46648,
+      "title": "Настоящий детектив",
+      "first_air_date": "2014",
       "vote_average": 8.469,
-      "poster_path": "/31GxMIkr22Ur02DDVqeTR2NmRii.jpg"
+      "poster_path": "/1p60ehq2diow72QQC8pyppfexky.jpg"
     },
     {
-      "rank": 140,
+      "rank": 139,
       "id": 94796,
       "title": "Любовное приземление",
       "first_air_date": "2019",
       "vote_average": 8.467,
       "poster_path": "/fgBNLPr6mC8pxuR79ENAJY4nBmj.jpg"
+    },
+    {
+      "rank": 140,
+      "id": 85843,
+      "title": "Задержи этот звук: Звуки жизни",
+      "first_air_date": "2019",
+      "vote_average": 8.467,
+      "poster_path": "/31GxMIkr22Ur02DDVqeTR2NmRii.jpg"
     },
     {
       "rank": 141,
@@ -5152,7 +5152,7 @@
       "id": 279932,
       "title": "Ищите женщину",
       "first_air_date": "1983",
-      "vote_average": 8.461,
+      "vote_average": 8.462,
       "poster_path": "/dxccKoz4ZiTcMO4QNX15HQnjY6K.jpg"
     },
     {
@@ -5197,6 +5197,14 @@
     },
     {
       "rank": 151,
+      "id": 231725,
+      "title": "Русалочки: Морская магия",
+      "first_air_date": "2024",
+      "vote_average": 8.457,
+      "poster_path": "/v7BK8BS4POSRtvWzhxlmNb5dqYq.jpg"
+    },
+    {
+      "rank": 152,
       "id": 66496,
       "title": "Отряд Хваран",
       "first_air_date": "2016",
@@ -5204,7 +5212,7 @@
       "poster_path": "/sXEiMRfG2IiSpa7gVWY401L6n21.jpg"
     },
     {
-      "rank": 152,
+      "rank": 153,
       "id": 72636,
       "title": "Созданный в Бездне",
       "first_air_date": "2017",
@@ -5212,7 +5220,7 @@
       "poster_path": "/9u7l9e66evlo9XM9LYkYkJNUUT5.jpg"
     },
     {
-      "rank": 153,
+      "rank": 154,
       "id": 61222,
       "title": "Конь БоДжек",
       "first_air_date": "2014",
@@ -5220,36 +5228,28 @@
       "poster_path": "/t4on3Lm3thEIOHVBJdb6T637mbT.jpg"
     },
     {
-      "rank": 154,
-      "id": 231725,
-      "title": "Русалочки: Морская магия",
-      "first_air_date": "2024",
-      "vote_average": 8.453,
-      "poster_path": "/v7BK8BS4POSRtvWzhxlmNb5dqYq.jpg"
-    },
-    {
       "rank": 155,
       "id": 96650,
       "title": "Приключения Паддингтона",
       "first_air_date": "2019",
-      "vote_average": 8.452,
+      "vote_average": 8.451,
       "poster_path": "/ajuWTKpQaK7mU7Ac65wtweyj9Dz.jpg"
     },
     {
       "rank": 156,
-      "id": 114410,
-      "title": "Человек-бензопила",
-      "first_air_date": "2022",
-      "vote_average": 8.45,
-      "poster_path": "/92Ds0hOHObvZBekqneimrGpxyXh.jpg"
-    },
-    {
-      "rank": 157,
       "id": 99671,
       "title": "Триггер",
       "first_air_date": "2018",
       "vote_average": 8.449,
       "poster_path": "/uuazbi6lYO7NsFrslI4UU96NJ30.jpg"
+    },
+    {
+      "rank": 157,
+      "id": 114410,
+      "title": "Человек-бензопила",
+      "first_air_date": "2022",
+      "vote_average": 8.449,
+      "poster_path": "/92Ds0hOHObvZBekqneimrGpxyXh.jpg"
     },
     {
       "rank": 158,
@@ -5280,7 +5280,7 @@
       "id": 63429,
       "title": "Адъютант его превосходительства",
       "first_air_date": "1970",
-      "vote_average": 8.444,
+      "vote_average": 8.443,
       "poster_path": "/6izrBaS0yfaNv1TrMF13hwscJaM.jpg"
     },
     {
@@ -5288,7 +5288,7 @@
       "id": 61663,
       "title": "Твоя апрельская ложь",
       "first_air_date": "2014",
-      "vote_average": 8.442,
+      "vote_average": 8.441,
       "poster_path": "/6nRbyiZN5DaVuV13FNPA2cpZ3ZG.jpg"
     },
     {
@@ -5301,19 +5301,19 @@
     },
     {
       "rank": 164,
-      "id": 213402,
-      "title": "Кулинарные скитания в параллельном мире",
-      "first_air_date": "2023",
-      "vote_average": 8.439,
-      "poster_path": "/h8xhmuQu3gww9fJr39j58wbpRmM.jpg"
-    },
-    {
-      "rank": 165,
       "id": 197851,
       "title": "Начальник разведки",
       "first_air_date": "2022",
       "vote_average": 8.439,
       "poster_path": "/ozw0EE2Tv5oKW7aCsXoGBJ5DPWb.jpg"
+    },
+    {
+      "rank": 165,
+      "id": 213402,
+      "title": "Кулинарные скитания в параллельном мире",
+      "first_air_date": "2023",
+      "vote_average": 8.437,
+      "poster_path": "/h8xhmuQu3gww9fJr39j58wbpRmM.jpg"
     },
     {
       "rank": 166,
@@ -5352,7 +5352,7 @@
       "id": 117465,
       "title": "Адский рай",
       "first_air_date": "2023",
-      "vote_average": 8.429,
+      "vote_average": 8.428,
       "poster_path": "/75OaIA4S8ZKFVNmKnTCgAcNqwlC.jpg"
     },
     {
@@ -5389,19 +5389,19 @@
     },
     {
       "rank": 175,
+      "id": 279041,
+      "title": "Двойной путь",
+      "first_air_date": "2025",
+      "vote_average": 8.423,
+      "poster_path": "/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg"
+    },
+    {
+      "rank": 176,
       "id": 205050,
       "title": "Рубеж Шангри-Ла",
       "first_air_date": "2023",
       "vote_average": 8.423,
       "poster_path": "/xAWxdsfRwq0GI5crBB0VKw9q1n1.jpg"
-    },
-    {
-      "rank": 176,
-      "id": 279041,
-      "title": "Двойной путь",
-      "first_air_date": "2025",
-      "vote_average": 8.421,
-      "poster_path": "/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg"
     },
     {
       "rank": 177,
@@ -5413,6 +5413,14 @@
     },
     {
       "rank": 178,
+      "id": 263043,
+      "title": "Сы Цзинь",
+      "first_air_date": "2025",
+      "vote_average": 8.415,
+      "poster_path": "/1PsrKjBhLfbaxb349TEzd1XPSSR.jpg"
+    },
+    {
+      "rank": 179,
       "id": 112398,
       "title": "Благословение небожителей",
       "first_air_date": "2020",
@@ -5420,20 +5428,12 @@
       "poster_path": "/bpZGjRLgqfa1C4QA6TxxiycCaLI.jpg"
     },
     {
-      "rank": 179,
+      "rank": 180,
       "id": 45915,
       "title": "Карпов",
       "first_air_date": "2012",
       "vote_average": 8.415,
       "poster_path": "/xJqUaNO7hraeIQUH31kd54P6uJ7.jpg"
-    },
-    {
-      "rank": 180,
-      "id": 263043,
-      "title": "Сы Цзинь",
-      "first_air_date": "2025",
-      "vote_average": 8.414,
-      "poster_path": "/1PsrKjBhLfbaxb349TEzd1XPSSR.jpg"
     },
     {
       "rank": 181,
@@ -5509,19 +5509,19 @@
     },
     {
       "rank": 190,
-      "id": 216445,
-      "title": "Мой сигнальный огонь",
-      "first_air_date": "2023",
-      "vote_average": 8.396,
-      "poster_path": "/7eWgQuzsbgwUCKbwOWchLIf54XQ.jpg"
-    },
-    {
-      "rank": 191,
       "id": 60573,
       "title": "Силиконовая долина",
       "first_air_date": "2014",
       "vote_average": 8.396,
       "poster_path": "/uUrc4BHt0o2pmpJ8wlgG3Vm5TAl.jpg"
+    },
+    {
+      "rank": 191,
+      "id": 216445,
+      "title": "Мой сигнальный огонь",
+      "first_air_date": "2023",
+      "vote_average": 8.395,
+      "poster_path": "/7eWgQuzsbgwUCKbwOWchLIf54XQ.jpg"
     },
     {
       "rank": 192,
@@ -5552,7 +5552,7 @@
       "id": 108284,
       "title": "История девятихвостого лиса",
       "first_air_date": "2020",
-      "vote_average": 8.392,
+      "vote_average": 8.391,
       "poster_path": "/w84u2jZ51qvwIb2eWqsuKedTP7V.jpg"
     },
     {
@@ -5573,19 +5573,19 @@
     },
     {
       "rank": 198,
-      "id": 64446,
-      "title": "Метод",
-      "first_air_date": "2015",
-      "vote_average": 8.387,
-      "poster_path": "/bChmceUFowRGkwghHw8EePyYSch.jpg"
-    },
-    {
-      "rank": 199,
       "id": 122182,
       "title": "Путешествия Чангэ",
       "first_air_date": "2021",
       "vote_average": 8.386,
       "poster_path": "/9cZNPDjY7f8b5vUnOHZMUcya5z7.jpg"
+    },
+    {
+      "rank": 199,
+      "id": 64446,
+      "title": "Метод",
+      "first_air_date": "2015",
+      "vote_average": 8.386,
+      "poster_path": "/bChmceUFowRGkwghHw8EePyYSch.jpg"
     },
     {
       "rank": 200,
@@ -5613,19 +5613,19 @@
     },
     {
       "rank": 203,
-      "id": 1891,
-      "title": "Рим",
-      "first_air_date": "2005",
-      "vote_average": 8.38,
-      "poster_path": "/iku76TStBOYeWOMDvX5UNZAbOF0.jpg"
-    },
-    {
-      "rank": 204,
       "id": 110655,
       "title": "Пробуждение: Великие Сельджуки",
       "first_air_date": "2020",
       "vote_average": 8.379,
       "poster_path": "/oX7GxT6ah1vA6uwrx5uiw2M2sXA.jpg"
+    },
+    {
+      "rank": 204,
+      "id": 1891,
+      "title": "Рим",
+      "first_air_date": "2005",
+      "vote_average": 8.379,
+      "poster_path": "/iku76TStBOYeWOMDvX5UNZAbOF0.jpg"
     },
     {
       "rank": 205,
@@ -5680,7 +5680,7 @@
       "id": 231503,
       "title": "Дикий",
       "first_air_date": "2023",
-      "vote_average": 8.37,
+      "vote_average": 8.368,
       "poster_path": "/b0h4BxSMsxKmu63Y8QUyJYJI3hv.jpg"
     },
     {
@@ -5693,14 +5693,6 @@
     },
     {
       "rank": 213,
-      "id": 274556,
-      "title": "Далёкий город",
-      "first_air_date": "2024",
-      "vote_average": 8.366,
-      "poster_path": "/vHK6YZFfbCXis8R8Rc1e6xyzO9J.jpg"
-    },
-    {
-      "rank": 214,
       "id": 5904,
       "title": "Гостья из будущего",
       "first_air_date": "1985",
@@ -5708,7 +5700,7 @@
       "poster_path": "/ahjecMDcBkcxxaKqsH66sJwapAC.jpg"
     },
     {
-      "rank": 215,
+      "rank": 214,
       "id": 74387,
       "title": "Крайний космос",
       "first_air_date": "2018",
@@ -5716,12 +5708,20 @@
       "poster_path": "/7KRkgjOUKYkvbPtOFflBklUwPhP.jpg"
     },
     {
-      "rank": 216,
+      "rank": 215,
       "id": 127532,
       "title": "Поднятие уровня в одиночку",
       "first_air_date": "2024",
       "vote_average": 8.364,
       "poster_path": "/8u56LKz0An8xa9YaFtkxsDKc5N5.jpg"
+    },
+    {
+      "rank": 216,
+      "id": 274556,
+      "title": "Далёкий город",
+      "first_air_date": "2024",
+      "vote_average": 8.363,
+      "poster_path": "/vHK6YZFfbCXis8R8Rc1e6xyzO9J.jpg"
     },
     {
       "rank": 217,
@@ -5765,19 +5765,19 @@
     },
     {
       "rank": 222,
+      "id": 65484,
+      "title": "В поисках капитана Гранта",
+      "first_air_date": "1986",
+      "vote_average": 8.359,
+      "poster_path": "/8BDG6C7cYWYJvL6GpkMjpc5NOfL.jpg"
+    },
+    {
+      "rank": 223,
       "id": 63351,
       "title": "Нарко",
       "first_air_date": "2015",
       "vote_average": 8.358,
       "poster_path": "/51et4U2FGR7eEroNrAxdL3nSP0O.jpg"
-    },
-    {
-      "rank": 223,
-      "id": 65484,
-      "title": "В поисках капитана Гранта",
-      "first_air_date": "1986",
-      "vote_average": 8.358,
-      "poster_path": "/8BDG6C7cYWYJvL6GpkMjpc5NOfL.jpg"
     },
     {
       "rank": 224,
@@ -5821,19 +5821,19 @@
     },
     {
       "rank": 229,
-      "id": 229202,
-      "title": "История розы",
-      "first_air_date": "2024",
-      "vote_average": 8.347,
-      "poster_path": "/aQUJc7IRjpTwzqIWX160mJfntIl.jpg"
-    },
-    {
-      "rank": 230,
       "id": 1920,
       "title": "Твин Пикс",
       "first_air_date": "1989",
       "vote_average": 8.347,
       "poster_path": "/tx5JCh2lv1QISBbVYe22cpUm5ss.jpg"
+    },
+    {
+      "rank": 230,
+      "id": 229202,
+      "title": "История розы",
+      "first_air_date": "2024",
+      "vote_average": 8.346,
+      "poster_path": "/aQUJc7IRjpTwzqIWX160mJfntIl.jpg"
     },
     {
       "rank": 231,
@@ -5848,7 +5848,7 @@
       "id": 106761,
       "title": "Пропавшие: Другая сторона",
       "first_air_date": "2020",
-      "vote_average": 8.345,
+      "vote_average": 8.344,
       "poster_path": "/uGZzGuQjVd0X4Bgcaph4WpqC1qh.jpg"
     },
     {
@@ -5877,14 +5877,6 @@
     },
     {
       "rank": 236,
-      "id": 88046,
-      "title": "Пламенная бригада пожарных",
-      "first_air_date": "2019",
-      "vote_average": 8.341,
-      "poster_path": "/1SxLmik7KMwxiufMlkKu4ULIb0r.jpg"
-    },
-    {
-      "rank": 237,
       "id": 204589,
       "title": "Мой идеальный незнакомец",
       "first_air_date": "2023",
@@ -5892,20 +5884,28 @@
       "poster_path": "/mWsEfV8SHCOtkHxJoTj7NW86Uh1.jpg"
     },
     {
-      "rank": 238,
+      "rank": 237,
       "id": 73223,
       "title": "Чёрный клевер",
       "first_air_date": "2017",
-      "vote_average": 8.339,
+      "vote_average": 8.34,
       "poster_path": "/vcsAzsoSJEHgJZ29EkxXWSEVbDN.jpg"
     },
     {
-      "rank": 239,
+      "rank": 238,
       "id": 63926,
       "title": "One Punch Man",
       "first_air_date": "2015",
       "vote_average": 8.339,
       "poster_path": "/nhq66gOdiAp5mnNbVsxAonliffa.jpg"
+    },
+    {
+      "rank": 239,
+      "id": 88046,
+      "title": "Пламенная бригада пожарных",
+      "first_air_date": "2019",
+      "vote_average": 8.338,
+      "poster_path": "/1SxLmik7KMwxiufMlkKu4ULIb0r.jpg"
     },
     {
       "rank": 240,
@@ -5928,7 +5928,7 @@
       "id": 60574,
       "title": "Острые козырьки",
       "first_air_date": "2013",
-      "vote_average": 8.334,
+      "vote_average": 8.333,
       "poster_path": "/pVJzfWgb3sHN29hLaiI5jmBN9vx.jpg"
     },
     {
@@ -5936,7 +5936,7 @@
       "id": 228878,
       "title": "Частые побочные явления",
       "first_air_date": "2024",
-      "vote_average": 8.332,
+      "vote_average": 8.331,
       "poster_path": "/s42PAPE7p08C7JIUUEU4wTNstwm.jpg"
     },
     {
@@ -5957,27 +5957,27 @@
     },
     {
       "rank": 246,
-      "id": 64581,
-      "title": "Мегрэ",
-      "first_air_date": "1991",
-      "vote_average": 8.329,
-      "poster_path": "/g0edW8BO81SbM36kJKnId0oaAjw.jpg"
-    },
-    {
-      "rank": 247,
       "id": 62266,
       "title": "Убей меня, исцели меня",
       "first_air_date": "2015",
-      "vote_average": 8.328,
+      "vote_average": 8.329,
       "poster_path": "/nfily91gEdvdhyMeLg6NA3f3snH.jpg"
     },
     {
-      "rank": 248,
+      "rank": 247,
       "id": 60622,
       "title": "Фарго",
       "first_air_date": "2014",
       "vote_average": 8.327,
       "poster_path": "/r8HpRhKl5q0kiNehdjVOmTC7K7p.jpg"
+    },
+    {
+      "rank": 248,
+      "id": 64581,
+      "title": "Мегрэ",
+      "first_air_date": "1991",
+      "vote_average": 8.326,
+      "poster_path": "/g0edW8BO81SbM36kJKnId0oaAjw.jpg"
     },
     {
       "rank": 249,
@@ -6053,19 +6053,19 @@
     },
     {
       "rank": 258,
-      "id": 94404,
-      "title": "Дорохедоро",
-      "first_air_date": "2020",
-      "vote_average": 8.31,
-      "poster_path": "/tpjbZZc6EYWTaJ42AvFCEcisEUa.jpg"
-    },
-    {
-      "rank": 259,
       "id": 278573,
       "title": "Жена принца XXI века",
       "first_air_date": "2026",
       "vote_average": 8.31,
       "poster_path": "/4EDKW5nyVYmTvqU3AV6aRMrIkFU.jpg"
+    },
+    {
+      "rank": 259,
+      "id": 94404,
+      "title": "Дорохедоро",
+      "first_air_date": "2020",
+      "vote_average": 8.309,
+      "poster_path": "/tpjbZZc6EYWTaJ42AvFCEcisEUa.jpg"
     },
     {
       "rank": 260,
@@ -6112,7 +6112,7 @@
       "id": 158865,
       "title": "Слепцы",
       "first_air_date": "2022",
-      "vote_average": 8.304,
+      "vote_average": 8.305,
       "poster_path": "/qHoH58my1xhHc0jYpvPcDFXZrsf.jpg"
     },
     {
@@ -6125,6 +6125,14 @@
     },
     {
       "rank": 267,
+      "id": 86801,
+      "title": "Ленинград 46",
+      "first_air_date": "2015",
+      "vote_average": 8.302,
+      "poster_path": "/9GdCWv2BsV8autEAQmSqe1OWhMk.jpg"
+    },
+    {
+      "rank": 268,
       "id": 62741,
       "title": "Очень приятно, Бог",
       "first_air_date": "2012",
@@ -6132,20 +6140,12 @@
       "poster_path": "/4sbKZDIoKYiN5H3deSKByTs5VzY.jpg"
     },
     {
-      "rank": 268,
+      "rank": 269,
       "id": 56568,
       "title": "Нана",
       "first_air_date": "2006",
       "vote_average": 8.302,
       "poster_path": "/uFMwYcTFfOdjnrTWIzuTkkAIF5E.jpg"
-    },
-    {
-      "rank": 269,
-      "id": 86801,
-      "title": "Ленинград 46",
-      "first_air_date": "2015",
-      "vote_average": 8.301,
-      "poster_path": "/9GdCWv2BsV8autEAQmSqe1OWhMk.jpg"
     },
     {
       "rank": 270,
@@ -6192,7 +6192,7 @@
       "id": 283123,
       "title": "Мечта Эшрефа",
       "first_air_date": "2025",
-      "vote_average": 8.293,
+      "vote_average": 8.292,
       "poster_path": "/mYG3mcnKwyrPMcZzkO9pIyE9UX1.jpg"
     },
     {
@@ -6261,19 +6261,19 @@
     },
     {
       "rank": 284,
+      "id": 64052,
+      "title": "Ментовские войны",
+      "first_air_date": "2005",
+      "vote_average": 8.287,
+      "poster_path": "/4gvHCfKYwWSXZL2LHRgS4RVvI5S.jpg"
+    },
+    {
+      "rank": 285,
       "id": 1425,
       "title": "Карточный домик",
       "first_air_date": "2013",
       "vote_average": 8.285,
       "poster_path": "/ffsZwNarxYv9br5DyslkBXFspgp.jpg"
-    },
-    {
-      "rank": 285,
-      "id": 146339,
-      "title": "Пощади меня, великий господин!",
-      "first_air_date": "2021",
-      "vote_average": 8.284,
-      "poster_path": "/hH5vGdXJW8Qkn0ew3CEjKDdhRIe.jpg"
     },
     {
       "rank": 286,
@@ -6285,19 +6285,19 @@
     },
     {
       "rank": 287,
+      "id": 146339,
+      "title": "Пощади меня, великий господин!",
+      "first_air_date": "2021",
+      "vote_average": 8.283,
+      "poster_path": "/hH5vGdXJW8Qkn0ew3CEjKDdhRIe.jpg"
+    },
+    {
+      "rank": 288,
       "id": 67018,
       "title": "Легенда синего моря",
       "first_air_date": "2016",
       "vote_average": 8.282,
       "poster_path": "/lI5ngBpdH2hOiXNpJTn96lgdnGB.jpg"
-    },
-    {
-      "rank": 288,
-      "id": 64052,
-      "title": "Ментовские войны",
-      "first_air_date": "2005",
-      "vote_average": 8.279,
-      "poster_path": "/4gvHCfKYwWSXZL2LHRgS4RVvI5S.jpg"
     },
     {
       "rank": 289,
@@ -6317,19 +6317,19 @@
     },
     {
       "rank": 291,
-      "id": 30877,
-      "title": "Бригада",
-      "first_air_date": "2002",
-      "vote_average": 8.275,
-      "poster_path": "/nZBVnI2gWZ4OFnpxU49j3kYavYz.jpg"
-    },
-    {
-      "rank": 292,
       "id": 100626,
       "title": "Магомаев",
       "first_air_date": "2020",
       "vote_average": 8.274,
       "poster_path": "/oncpfokdpuRGqoZM2rcSIBwQoI2.jpg"
+    },
+    {
+      "rank": 292,
+      "id": 30877,
+      "title": "Бригада",
+      "first_air_date": "2002",
+      "vote_average": 8.274,
+      "poster_path": "/nZBVnI2gWZ4OFnpxU49j3kYavYz.jpg"
     },
     {
       "rank": 293,
@@ -6437,14 +6437,6 @@
     },
     {
       "rank": 306,
-      "id": 94664,
-      "title": "Реинкарнация безработного: История о приключениях в другом мире",
-      "first_air_date": "2021",
-      "vote_average": 8.262,
-      "poster_path": "/bC2DRV5S6BDtW0DmAqN3g3xtLoP.jpg"
-    },
-    {
-      "rank": 307,
       "id": 247718,
       "title": "Гангстерленд",
       "first_air_date": "2025",
@@ -6452,15 +6444,7 @@
       "poster_path": "/vuKwmIVw6lClfzOtGzakhl47mjA.jpg"
     },
     {
-      "rank": 308,
-      "id": 233347,
-      "title": "Учебная группа",
-      "first_air_date": "2025",
-      "vote_average": 8.262,
-      "poster_path": "/ciVL0TLdysKkhQxVUnKKyEBTNx.jpg"
-    },
-    {
-      "rank": 309,
+      "rank": 307,
       "id": 96162,
       "title": "Итхэвон класс",
       "first_air_date": "2020",
@@ -6468,7 +6452,7 @@
       "poster_path": "/qg7q0piY0fTt2enlIRHwKKRwNjS.jpg"
     },
     {
-      "rank": 310,
+      "rank": 308,
       "id": 128883,
       "title": "Ча-ча-ча в приморском городе",
       "first_air_date": "2021",
@@ -6476,7 +6460,7 @@
       "poster_path": "/en6lrlJ1DhyvkeZEqrk3R6EJz1p.jpg"
     },
     {
-      "rank": 311,
+      "rank": 309,
       "id": 48891,
       "title": "Бруклин 9-9",
       "first_air_date": "2013",
@@ -6484,7 +6468,15 @@
       "poster_path": "/77mEUuM28cSV8YSn4EcF3koRHHT.jpg"
     },
     {
-      "rank": 312,
+      "rank": 310,
+      "id": 233347,
+      "title": "Учебная группа",
+      "first_air_date": "2025",
+      "vote_average": 8.26,
+      "poster_path": "/ciVL0TLdysKkhQxVUnKKyEBTNx.jpg"
+    },
+    {
+      "rank": 311,
       "id": 300388,
       "title": "Розы и грехи",
       "first_air_date": "2025",
@@ -6492,7 +6484,7 @@
       "poster_path": "/3Qwhs7xxf9LILllWLnxbSaCBNDf.jpg"
     },
     {
-      "rank": 313,
+      "rank": 312,
       "id": 110510,
       "title": "Грозовые ворота",
       "first_air_date": "2008",
@@ -6500,7 +6492,7 @@
       "poster_path": "/oN03opQ5HpJa2eSC4vzHl1PdMTo.jpg"
     },
     {
-      "rank": 314,
+      "rank": 313,
       "id": 114097,
       "title": "Первый отдел",
       "first_air_date": "2020",
@@ -6508,15 +6500,15 @@
       "poster_path": "/jsGVP2bTfvqRdapXL7Lic0VVyv8.jpg"
     },
     {
-      "rank": 315,
-      "id": 225180,
-      "title": "Голубоглазый самурай",
-      "first_air_date": "2023",
+      "rank": 314,
+      "id": 153621,
+      "title": "5:32",
+      "first_air_date": "2021",
       "vote_average": 8.258,
-      "poster_path": "/lO3ZWFH7EKHadZayhwiYEgigL5.jpg"
+      "poster_path": "/ouzzoDUEsJbO1TYePHTEPOdCK4b.jpg"
     },
     {
-      "rank": 316,
+      "rank": 315,
       "id": 253,
       "title": "Звездный путь",
       "first_air_date": "1966",
@@ -6524,12 +6516,20 @@
       "poster_path": "/f2wbC7fxiOJqzTb6HPr4N6bsjLF.jpg"
     },
     {
-      "rank": 317,
-      "id": 153621,
-      "title": "5:32",
+      "rank": 316,
+      "id": 94664,
+      "title": "Реинкарнация безработного: История о приключениях в другом мире",
       "first_air_date": "2021",
       "vote_average": 8.257,
-      "poster_path": "/ouzzoDUEsJbO1TYePHTEPOdCK4b.jpg"
+      "poster_path": "/bC2DRV5S6BDtW0DmAqN3g3xtLoP.jpg"
+    },
+    {
+      "rank": 317,
+      "id": 225180,
+      "title": "Голубоглазый самурай",
+      "first_air_date": "2023",
+      "vote_average": 8.257,
+      "poster_path": "/lO3ZWFH7EKHadZayhwiYEgigL5.jpg"
     },
     {
       "rank": 318,
@@ -6581,19 +6581,19 @@
     },
     {
       "rank": 324,
+      "id": 105,
+      "title": "Секс в большом городе",
+      "first_air_date": "1998",
+      "vote_average": 8.255,
+      "poster_path": "/3fOeTFOMpY9hldaQivq2JsnNNk.jpg"
+    },
+    {
+      "rank": 325,
       "id": 44807,
       "title": "В чем вина Фатмагюль?",
       "first_air_date": "2010",
       "vote_average": 8.254,
       "poster_path": "/mXRxtzgu8Q3y8rSiSEf9qMQIpvM.jpg"
-    },
-    {
-      "rank": 325,
-      "id": 105,
-      "title": "Секс в большом городе",
-      "first_air_date": "1998",
-      "vote_average": 8.254,
-      "poster_path": "/3fOeTFOMpY9hldaQivq2JsnNNk.jpg"
     },
     {
       "rank": 326,
@@ -6605,11 +6605,11 @@
     },
     {
       "rank": 327,
-      "id": 44821,
-      "title": "Вера",
-      "first_air_date": "2012",
+      "id": 17635,
+      "title": "Запретная любовь",
+      "first_air_date": "2008",
       "vote_average": 8.253,
-      "poster_path": "/7OpDNXpe3AYoJXHp3FosYPLbFVD.jpg"
+      "poster_path": "/xHulNzEqtgkTuwrRorBRXdGzHML.jpg"
     },
     {
       "rank": 328,
@@ -6621,6 +6621,14 @@
     },
     {
       "rank": 329,
+      "id": 44821,
+      "title": "Вера",
+      "first_air_date": "2012",
+      "vote_average": 8.252,
+      "poster_path": "/7OpDNXpe3AYoJXHp3FosYPLbFVD.jpg"
+    },
+    {
+      "rank": 330,
       "id": 46849,
       "title": "Наши матери, наши отцы",
       "first_air_date": "2013",
@@ -6628,28 +6636,20 @@
       "poster_path": "/r2h5P4KVgNVxAMbqVgx8xx6KdIE.jpg"
     },
     {
-      "rank": 330,
-      "id": 17635,
-      "title": "Запретная любовь",
-      "first_air_date": "2008",
-      "vote_average": 8.252,
-      "poster_path": "/xHulNzEqtgkTuwrRorBRXdGzHML.jpg"
-    },
-    {
       "rank": 331,
-      "id": 127529,
-      "title": "Охотничьи псы",
-      "first_air_date": "2023",
-      "vote_average": 8.25,
-      "poster_path": "/zFL0ut2MFO2JcvxVsEWD4ojD5FB.jpg"
-    },
-    {
-      "rank": 332,
       "id": 231100,
       "title": "Безграничная любовь",
       "first_air_date": "2023",
       "vote_average": 8.249,
       "poster_path": "/ycJmOkrz4sWI5cAyAiY9Zm31AKi.jpg"
+    },
+    {
+      "rank": 332,
+      "id": 127529,
+      "title": "Охотничьи псы",
+      "first_air_date": "2023",
+      "vote_average": 8.249,
+      "poster_path": "/zFL0ut2MFO2JcvxVsEWD4ojD5FB.jpg"
     },
     {
       "rank": 333,
@@ -6669,6 +6669,14 @@
     },
     {
       "rank": 335,
+      "id": 204066,
+      "title": "Жуков",
+      "first_air_date": "2012",
+      "vote_average": 8.247,
+      "poster_path": "/tdJnGrQafGvJB49ZG3TSEipf0zu.jpg"
+    },
+    {
+      "rank": 336,
       "id": 4743,
       "title": "Черная лагуна",
       "first_air_date": "2007",
@@ -6676,7 +6684,7 @@
       "poster_path": "/C90a9w3t5D6f9ovkBNRmRc2gTg.jpg"
     },
     {
-      "rank": 336,
+      "rank": 337,
       "id": 87428,
       "title": "Почему женщины убивают",
       "first_air_date": "2019",
@@ -6684,20 +6692,12 @@
       "poster_path": "/9rzkfaW7nKbHU6nUHc9WTV5mTF2.jpg"
     },
     {
-      "rank": 337,
+      "rank": 338,
       "id": 157744,
       "title": "1923",
       "first_air_date": "2022",
       "vote_average": 8.246,
       "poster_path": "/ev1gjFPj81uuSUIRhveVbztRrqa.jpg"
-    },
-    {
-      "rank": 338,
-      "id": 204066,
-      "title": "Жуков",
-      "first_air_date": "2012",
-      "vote_average": 8.246,
-      "poster_path": "/tdJnGrQafGvJB49ZG3TSEipf0zu.jpg"
     },
     {
       "rank": 339,
@@ -6709,19 +6709,19 @@
     },
     {
       "rank": 340,
-      "id": 107075,
-      "title": "Дело чести",
-      "first_air_date": "2014",
-      "vote_average": 8.244,
-      "poster_path": "/sA5GbdOgNy3xvHZ9zEJGx5aYoki.jpg"
-    },
-    {
-      "rank": 341,
       "id": 68349,
       "title": "Фея тяжёлой атлетики",
       "first_air_date": "2016",
       "vote_average": 8.244,
       "poster_path": "/jBYIOMCvt4JfbVt35rnYp309meF.jpg"
+    },
+    {
+      "rank": 341,
+      "id": 107075,
+      "title": "Дело чести",
+      "first_air_date": "2014",
+      "vote_average": 8.243,
+      "poster_path": "/sA5GbdOgNy3xvHZ9zEJGx5aYoki.jpg"
     },
     {
       "rank": 342,
@@ -6744,7 +6744,7 @@
       "id": 63927,
       "title": "Шесть летающих драконов",
       "first_air_date": "2015",
-      "vote_average": 8.242,
+      "vote_average": 8.241,
       "poster_path": "/st0t4rV2NxCb0rL4COweviRdkPP.jpg"
     },
     {
@@ -6805,19 +6805,19 @@
     },
     {
       "rank": 352,
-      "id": 5829,
-      "title": "Горячая точка",
-      "first_air_date": "2008",
-      "vote_average": 8.237,
-      "poster_path": "/by1RMpxw15VaMrQsXr9J2bR7qHS.jpg"
-    },
-    {
-      "rank": 353,
       "id": 903,
       "title": "Книжный магазин Блэка",
       "first_air_date": "2000",
       "vote_average": 8.237,
       "poster_path": "/5msK4jLX37sydaYjQj1XKKQ1QED.jpg"
+    },
+    {
+      "rank": 353,
+      "id": 5829,
+      "title": "Горячая точка",
+      "first_air_date": "2008",
+      "vote_average": 8.236,
+      "poster_path": "/by1RMpxw15VaMrQsXr9J2bR7qHS.jpg"
     },
     {
       "rank": 354,
@@ -6853,19 +6853,19 @@
     },
     {
       "rank": 358,
-      "id": 99489,
-      "title": "Пентхаус",
-      "first_air_date": "2020",
-      "vote_average": 8.232,
-      "poster_path": "/zHfHvj804s9dAjJxtesrc2n3arE.jpg"
-    },
-    {
-      "rank": 359,
       "id": 99988,
       "title": "Красная королева",
       "first_air_date": "2015",
       "vote_average": 8.232,
       "poster_path": "/mgdSJPXKIyj4MAIMXwLEphh7ZcR.jpg"
+    },
+    {
+      "rank": 359,
+      "id": 99489,
+      "title": "Пентхаус",
+      "first_air_date": "2020",
+      "vote_average": 8.231,
+      "poster_path": "/zHfHvj804s9dAjJxtesrc2n3arE.jpg"
     },
     {
       "rank": 360,
@@ -6877,14 +6877,6 @@
     },
     {
       "rank": 361,
-      "id": 73544,
-      "title": "Воин",
-      "first_air_date": "2019",
-      "vote_average": 8.226,
-      "poster_path": "/2V1VQA1k1qjsscwGaFmIjPcIx7y.jpg"
-    },
-    {
-      "rank": 362,
       "id": 152299,
       "title": "Ваша честь",
       "first_air_date": "2021",
@@ -6892,12 +6884,20 @@
       "poster_path": "/rN05Db7yRQRF8njxNcAP3pmlhCp.jpg"
     },
     {
-      "rank": 363,
+      "rank": 362,
       "id": 1622,
       "title": "Сверхъестественное",
       "first_air_date": "2005",
       "vote_average": 8.226,
       "poster_path": "/hvO99pEfSBxF55clgs8r4mpRzr.jpg"
+    },
+    {
+      "rank": 363,
+      "id": 73544,
+      "title": "Воин",
+      "first_air_date": "2019",
+      "vote_average": 8.225,
+      "poster_path": "/2V1VQA1k1qjsscwGaFmIjPcIx7y.jpg"
     },
     {
       "rank": 364,
@@ -6928,7 +6928,7 @@
       "id": 255064,
       "title": "Инцидент Дарвина",
       "first_air_date": "2026",
-      "vote_average": 8.224,
+      "vote_average": 8.223,
       "poster_path": "/czZ1X8djGNlkCxsMJ8pjj2dDro5.jpg"
     },
     {
@@ -6957,14 +6957,6 @@
     },
     {
       "rank": 371,
-      "id": 83988,
-      "title": "Россия молодая",
-      "first_air_date": "1984",
-      "vote_average": 8.218,
-      "poster_path": "/dawF20UbLQ5PEPmCN0wFaNWoG89.jpg"
-    },
-    {
-      "rank": 372,
       "id": 90706,
       "title": "Доктор Ё-хан",
       "first_air_date": "2019",
@@ -6972,23 +6964,23 @@
       "poster_path": "/2EtZ91FzsFRe3FFtAr29ESgW9QK.jpg"
     },
     {
-      "rank": 373,
+      "rank": 372,
       "id": 78102,
       "title": "Врата Штейна: Ноль",
       "first_air_date": "2018",
-      "vote_average": 8.216,
+      "vote_average": 8.217,
       "poster_path": "/qCzj8gkTAH9mVHd2FrlrMNy9Cdo.jpg"
     },
     {
-      "rank": 374,
-      "id": 91667,
-      "title": "Меч",
-      "first_air_date": "2009",
-      "vote_average": 8.216,
-      "poster_path": "/crD6dcCPyPJTpkxtI0QMyGZMtH5.jpg"
+      "rank": 373,
+      "id": 83988,
+      "title": "Россия молодая",
+      "first_air_date": "1984",
+      "vote_average": 8.217,
+      "poster_path": "/dawF20UbLQ5PEPmCN0wFaNWoG89.jpg"
     },
     {
-      "rank": 375,
+      "rank": 374,
       "id": 4588,
       "title": "Скорая помощь",
       "first_air_date": "1994",
@@ -6996,12 +6988,20 @@
       "poster_path": "/zGQAsphhdOsd19i5fnMwL72o4IQ.jpg"
     },
     {
-      "rank": 376,
+      "rank": 375,
       "id": 301507,
       "title": "Жаркое соперничество",
       "first_air_date": "2025",
       "vote_average": 8.215,
       "poster_path": "/2o4f2pQ1lsiRTIBox8nDBgMaBhQ.jpg"
+    },
+    {
+      "rank": 376,
+      "id": 91667,
+      "title": "Меч",
+      "first_air_date": "2009",
+      "vote_average": 8.215,
+      "poster_path": "/crD6dcCPyPJTpkxtI0QMyGZMtH5.jpg"
     },
     {
       "rank": 377,
@@ -7021,14 +7021,6 @@
     },
     {
       "rank": 379,
-      "id": 67419,
-      "title": "Виктория",
-      "first_air_date": "2016",
-      "vote_average": 8.212,
-      "poster_path": "/ev3E0tyCp2MuTYXx90zSQzgCASZ.jpg"
-    },
-    {
-      "rank": 380,
       "id": 4629,
       "title": "Звездные врата: ЗВ-1",
       "first_air_date": "1997",
@@ -7036,7 +7028,7 @@
       "poster_path": "/yshzSKKzZhi8V6d8CKMiXRlPYKm.jpg"
     },
     {
-      "rank": 381,
+      "rank": 380,
       "id": 79972,
       "title": "Мертвые души",
       "first_air_date": "1984",
@@ -7044,15 +7036,7 @@
       "poster_path": "/3mnMaZcorTOocPhdBma7vj1suF6.jpg"
     },
     {
-      "rank": 382,
-      "id": 285816,
-      "title": "Между нами химия",
-      "first_air_date": "2025",
-      "vote_average": 8.211,
-      "poster_path": "/mU9yvNZJhXczinlV8FY418Vn63G.jpg"
-    },
-    {
-      "rank": 383,
+      "rank": 381,
       "id": 157208,
       "title": "Логическая ошибка",
       "first_air_date": "2022",
@@ -7060,12 +7044,28 @@
       "poster_path": "/zUv0ivZTwsiJLyKVpcLT1ZfPhzH.jpg"
     },
     {
-      "rank": 384,
+      "rank": 382,
+      "id": 67419,
+      "title": "Виктория",
+      "first_air_date": "2016",
+      "vote_average": 8.211,
+      "poster_path": "/ev3E0tyCp2MuTYXx90zSQzgCASZ.jpg"
+    },
+    {
+      "rank": 383,
       "id": 88794,
       "title": "Ворон",
       "first_air_date": "2019",
       "vote_average": 8.21,
       "poster_path": "/vNZDNB2qo1GJD3qvVmvOhZfcwyX.jpg"
+    },
+    {
+      "rank": 384,
+      "id": 285816,
+      "title": "Между нами химия",
+      "first_air_date": "2025",
+      "vote_average": 8.21,
+      "poster_path": "/mU9yvNZJhXczinlV8FY418Vn63G.jpg"
     },
     {
       "rank": 385,
@@ -7104,7 +7104,7 @@
       "id": 65555,
       "title": "Чёрная любовь",
       "first_air_date": "2015",
-      "vote_average": 8.208,
+      "vote_average": 8.207,
       "poster_path": "/sxGRz9F4YgigJor3Y45rTvOxJon.jpg"
     },
     {
@@ -7125,14 +7125,6 @@
     },
     {
       "rank": 392,
-      "id": 34899,
-      "title": "Великолепный век",
-      "first_air_date": "2011",
-      "vote_average": 8.206,
-      "poster_path": "/vYKtZlzS0NEFoIv2myhTZdrY4xQ.jpg"
-    },
-    {
-      "rank": 393,
       "id": 16420,
       "title": "Мальчики краше цветов",
       "first_air_date": "2009",
@@ -7140,20 +7132,28 @@
       "poster_path": "/9IIDbs52GUKWXq6dPQECnPSIAwn.jpg"
     },
     {
-      "rank": 394,
-      "id": 76662,
-      "title": "Мой мистер",
-      "first_air_date": "2018",
+      "rank": 393,
+      "id": 34899,
+      "title": "Великолепный век",
+      "first_air_date": "2011",
       "vote_average": 8.205,
-      "poster_path": "/sRSfpYZIknAStBqZMFlfHlZP4Eb.jpg"
+      "poster_path": "/vYKtZlzS0NEFoIv2myhTZdrY4xQ.jpg"
     },
     {
-      "rank": 395,
+      "rank": 394,
       "id": 5738,
       "title": "Бангкок Хилтон",
       "first_air_date": "1989",
       "vote_average": 8.205,
       "poster_path": "/opjxaDFu2pWtBc9FqHvYGUWifV7.jpg"
+    },
+    {
+      "rank": 395,
+      "id": 76662,
+      "title": "Мой мистер",
+      "first_air_date": "2018",
+      "vote_average": 8.204,
+      "poster_path": "/sRSfpYZIknAStBqZMFlfHlZP4Eb.jpg"
     },
     {
       "rank": 396,
@@ -7168,7 +7168,7 @@
       "id": 68982,
       "title": "София",
       "first_air_date": "2016",
-      "vote_average": 8.202,
+      "vote_average": 8.201,
       "poster_path": "/zTEfkCigvnGb2HtSIwhihNJ3bZs.jpg"
     },
     {
@@ -7181,19 +7181,19 @@
     },
     {
       "rank": 399,
-      "id": 120089,
-      "title": "Семья шпиона",
-      "first_air_date": "2022",
-      "vote_average": 8.2,
-      "poster_path": "/xMqGSPjjnc4awD4R8JrRTW0IGOt.jpg"
-    },
-    {
-      "rank": 400,
       "id": 74682,
       "title": "Я не робот",
       "first_air_date": "2017",
       "vote_average": 8.2,
       "poster_path": "/28wEJH6c89tuYGF8H2rKqOj6DvV.jpg"
+    },
+    {
+      "rank": 400,
+      "id": 74821,
+      "title": "Правила игры",
+      "first_air_date": "2017",
+      "vote_average": 8.2,
+      "poster_path": "/2kK5H4k8qJDS0SSqQ25xKV3DZvB.jpg"
     },
     {
       "rank": 401,
@@ -7205,11 +7205,11 @@
     },
     {
       "rank": 402,
-      "id": 74821,
-      "title": "Правила игры",
-      "first_air_date": "2017",
+      "id": 120089,
+      "title": "Семья шпиона",
+      "first_air_date": "2022",
       "vote_average": 8.199,
-      "poster_path": "/2kK5H4k8qJDS0SSqQ25xKV3DZvB.jpg"
+      "poster_path": "/xMqGSPjjnc4awD4R8JrRTW0IGOt.jpg"
     },
     {
       "rank": 403,
@@ -7221,14 +7221,6 @@
     },
     {
       "rank": 404,
-      "id": 249907,
-      "title": "Наказание для храброго героя",
-      "first_air_date": "2026",
-      "vote_average": 8.198,
-      "poster_path": "/xfYlTsenye0neFwm5yPHXqhcbra.jpg"
-    },
-    {
-      "rank": 405,
       "id": 76479,
       "title": "Пацаны",
       "first_air_date": "2019",
@@ -7236,7 +7228,7 @@
       "poster_path": "/3NqlBDpWI83TgQ9nmeFwTVxEmtZ.jpg"
     },
     {
-      "rank": 406,
+      "rank": 405,
       "id": 54477,
       "title": "Я тебя слышу",
       "first_air_date": "2013",
@@ -7244,7 +7236,7 @@
       "poster_path": "/2NdfuwiYv7parvCbdbJs0bqozI1.jpg"
     },
     {
-      "rank": 407,
+      "rank": 406,
       "id": 70218,
       "title": "Анна-детективъ",
       "first_air_date": "2016",
@@ -7252,12 +7244,20 @@
       "poster_path": "/k4otJwAhR7qzfW9kcNaZyfv2q4n.jpg"
     },
     {
-      "rank": 408,
+      "rank": 407,
       "id": 16997,
       "title": "Тихий океан",
       "first_air_date": "2010",
       "vote_average": 8.197,
       "poster_path": "/uod90Vy93Cm27xQ7FjwGIElBOGd.jpg"
+    },
+    {
+      "rank": 408,
+      "id": 86830,
+      "title": "Вспыльчивый священник",
+      "first_air_date": "2019",
+      "vote_average": 8.196,
+      "poster_path": "/hPyifYLPhBCt8fVQnPyLU5OfIF7.jpg"
     },
     {
       "rank": 409,
@@ -7269,6 +7269,14 @@
     },
     {
       "rank": 410,
+      "id": 249907,
+      "title": "Наказание для храброго героя",
+      "first_air_date": "2026",
+      "vote_average": 8.196,
+      "poster_path": "/xfYlTsenye0neFwm5yPHXqhcbra.jpg"
+    },
+    {
+      "rank": 411,
       "id": 132979,
       "title": "Плохой и сумасшедший",
       "first_air_date": "2021",
@@ -7276,7 +7284,7 @@
       "poster_path": "/uf5E8LJ0b49zl9k5YVvV5JBOavW.jpg"
     },
     {
-      "rank": 411,
+      "rank": 412,
       "id": 68814,
       "title": "Силачка До Бон Сун",
       "first_air_date": "2017",
@@ -7284,20 +7292,12 @@
       "poster_path": "/sPdS6oUdXfBNGKROE5RY5s5laqx.jpg"
     },
     {
-      "rank": 412,
+      "rank": 413,
       "id": 96319,
       "title": "Внутри Лапенко",
       "first_air_date": "2019",
       "vote_average": 8.195,
       "poster_path": "/9QmgzNuBaNdsEfLKYHDBZXqiQHc.jpg"
-    },
-    {
-      "rank": 413,
-      "id": 86830,
-      "title": "Вспыльчивый священник",
-      "first_air_date": "2019",
-      "vote_average": 8.195,
-      "poster_path": "/hPyifYLPhBCt8fVQnPyLU5OfIF7.jpg"
     },
     {
       "rank": 414,
@@ -7317,22 +7317,6 @@
     },
     {
       "rank": 416,
-      "id": 222783,
-      "title": "Слабейший монстр",
-      "first_air_date": "2023",
-      "vote_average": 8.193,
-      "poster_path": "/gY5X2eB9h64pqwUPnslqnmGwaQ.jpg"
-    },
-    {
-      "rank": 417,
-      "id": 21771,
-      "title": "Королева Сондок",
-      "first_air_date": "2009",
-      "vote_average": 8.193,
-      "poster_path": "/vlIytr27MGO6gOYgC6OwgppI4xq.jpg"
-    },
-    {
-      "rank": 418,
       "id": 80706,
       "title": "Приключения капитана Врунгеля",
       "first_air_date": "",
@@ -7340,12 +7324,28 @@
       "poster_path": "/nPUmE2C9EwMrlZhTVOTHSsiSVUp.jpg"
     },
     {
-      "rank": 419,
+      "rank": 417,
       "id": 79066,
       "title": "Вне игры",
       "first_air_date": "2018",
       "vote_average": 8.192,
       "poster_path": "/qYMVmsYG5niAZsSGks6dg9FhxkM.jpg"
+    },
+    {
+      "rank": 418,
+      "id": 222783,
+      "title": "Слабейший монстр",
+      "first_air_date": "2023",
+      "vote_average": 8.192,
+      "poster_path": "/gY5X2eB9h64pqwUPnslqnmGwaQ.jpg"
+    },
+    {
+      "rank": 419,
+      "id": 21771,
+      "title": "Королева Сондок",
+      "first_air_date": "2009",
+      "vote_average": 8.192,
+      "poster_path": "/vlIytr27MGO6gOYgC6OwgppI4xq.jpg"
     },
     {
       "rank": 420,
@@ -7357,22 +7357,6 @@
     },
     {
       "rank": 421,
-      "id": 78110,
-      "title": "Тихий Дон",
-      "first_air_date": "2018",
-      "vote_average": 8.189,
-      "poster_path": "/3DkNJL1WM5mRn4EZ0mHFbWk3v8R.jpg"
-    },
-    {
-      "rank": 422,
-      "id": 113756,
-      "title": "Кухня купидона",
-      "first_air_date": "2022",
-      "vote_average": 8.188,
-      "poster_path": "/tv8HwKet4vkAWzsMP5vCCDFs0vo.jpg"
-    },
-    {
-      "rank": 423,
       "id": 94115,
       "title": "Сделано в Италии",
       "first_air_date": "2019",
@@ -7380,7 +7364,7 @@
       "poster_path": "/915pNDafgNKmmz8EKJ7MJq67UVn.jpg"
     },
     {
-      "rank": 424,
+      "rank": 422,
       "id": 221851,
       "title": "Выходи замуж за моего супруга!",
       "first_air_date": "2024",
@@ -7388,7 +7372,15 @@
       "poster_path": "/9ZptM9JBG7MwswjMnFRH0kIEG72.jpg"
     },
     {
-      "rank": 425,
+      "rank": 423,
+      "id": 78110,
+      "title": "Тихий Дон",
+      "first_air_date": "2018",
+      "vote_average": 8.188,
+      "poster_path": "/3DkNJL1WM5mRn4EZ0mHFbWk3v8R.jpg"
+    },
+    {
+      "rank": 424,
       "id": 68548,
       "title": "Апостол",
       "first_air_date": "2008",
@@ -7396,7 +7388,7 @@
       "poster_path": "/9C0RQVMi1Omy3CJ0cCTCNeUzEpy.jpg"
     },
     {
-      "rank": 426,
+      "rank": 425,
       "id": 204132,
       "title": "Война и мир",
       "first_air_date": "1966",
@@ -7404,7 +7396,7 @@
       "poster_path": null
     },
     {
-      "rank": 427,
+      "rank": 426,
       "id": 116386,
       "title": "Однажды разрушение постучалось в мою дверь",
       "first_air_date": "2021",
@@ -7412,12 +7404,20 @@
       "poster_path": "/ylh0MYLCp8qDHjbIuGP3fZhaXFg.jpg"
     },
     {
-      "rank": 428,
-      "id": 94947,
-      "title": "Полярный",
-      "first_air_date": "2019",
+      "rank": 427,
+      "id": 113756,
+      "title": "Кухня купидона",
+      "first_air_date": "2022",
       "vote_average": 8.186,
-      "poster_path": "/prGGalRL6dGOaiEf0Vd1AJfyXdu.jpg"
+      "poster_path": "/tv8HwKet4vkAWzsMP5vCCDFs0vo.jpg"
+    },
+    {
+      "rank": 428,
+      "id": 295509,
+      "title": "Военный повар становится легендой",
+      "first_air_date": "2026",
+      "vote_average": 8.186,
+      "poster_path": "/4AzsRBH85Y6k3EZDyTkxrx6KNhn.jpg"
     },
     {
       "rank": 429,
@@ -7429,19 +7429,19 @@
     },
     {
       "rank": 430,
+      "id": 94947,
+      "title": "Полярный",
+      "first_air_date": "2019",
+      "vote_average": 8.185,
+      "poster_path": "/prGGalRL6dGOaiEf0Vd1AJfyXdu.jpg"
+    },
+    {
+      "rank": 431,
       "id": 95479,
       "title": "Магическая битва",
       "first_air_date": "2020",
       "vote_average": 8.185,
       "poster_path": "/gsBwgwaW1YWHrQYbVymarruw1yN.jpg"
-    },
-    {
-      "rank": 431,
-      "id": 295509,
-      "title": "Военный повар становится легендой",
-      "first_air_date": "2026",
-      "vote_average": 8.184,
-      "poster_path": "/4AzsRBH85Y6k3EZDyTkxrx6KNhn.jpg"
     },
     {
       "rank": 432,
@@ -7453,6 +7453,14 @@
     },
     {
       "rank": 433,
+      "id": 82444,
+      "title": "Кардиохирурги",
+      "first_air_date": "2018",
+      "vote_average": 8.182,
+      "poster_path": "/6USBwnRYpRKnkdsft2j2aUTsO40.jpg"
+    },
+    {
+      "rank": 434,
       "id": 135652,
       "title": "Военный прокурор Доберман",
       "first_air_date": "2022",
@@ -7460,15 +7468,15 @@
       "poster_path": "/tnOCcUKCYxxXzJrGgVrS8yWvRny.jpg"
     },
     {
-      "rank": 434,
+      "rank": 435,
       "id": 64840,
       "title": "Сигнал",
       "first_air_date": "2016",
-      "vote_average": 8.182,
+      "vote_average": 8.181,
       "poster_path": "/4COiPvsmlW8x8c2u5Xe1xwHXgl2.jpg"
     },
     {
-      "rank": 435,
+      "rank": 436,
       "id": 61459,
       "title": "Паразит: Учение о жизни",
       "first_air_date": "2014",
@@ -7476,23 +7484,7 @@
       "poster_path": "/tKArAWlgpuEl7q8CRmBfSVLnFan.jpg"
     },
     {
-      "rank": 436,
-      "id": 82444,
-      "title": "Кардиохирурги",
-      "first_air_date": "2018",
-      "vote_average": 8.18,
-      "poster_path": "/6USBwnRYpRKnkdsft2j2aUTsO40.jpg"
-    },
-    {
       "rank": 437,
-      "id": 16869,
-      "title": "Спецназ",
-      "first_air_date": "2008",
-      "vote_average": 8.18,
-      "poster_path": "/qvxTcPuALUVyj5gCszJgutrUnQE.jpg"
-    },
-    {
-      "rank": 438,
       "id": 108255,
       "title": "О всех созданиях — больших и малых",
       "first_air_date": "2020",
@@ -7500,12 +7492,20 @@
       "poster_path": "/5DtP86IH3m9PnoKVtUs8fZQSy0l.jpg"
     },
     {
-      "rank": 439,
+      "rank": 438,
       "id": 1621,
       "title": "Подпольная империя",
       "first_air_date": "2010",
       "vote_average": 8.179,
       "poster_path": "/bVUUXRKGaEslWrIrCTOLB7WzxbT.jpg"
+    },
+    {
+      "rank": 439,
+      "id": 16869,
+      "title": "Спецназ",
+      "first_air_date": "2008",
+      "vote_average": 8.179,
+      "poster_path": "/qvxTcPuALUVyj5gCszJgutrUnQE.jpg"
     },
     {
       "rank": 440,
@@ -7541,6 +7541,14 @@
     },
     {
       "rank": 444,
+      "id": 57278,
+      "title": "Тайна",
+      "first_air_date": "2013",
+      "vote_average": 8.173,
+      "poster_path": "/zeL1acoA8ygEOJn7kUI1FItsYl0.jpg"
+    },
+    {
+      "rank": 445,
       "id": 65923,
       "title": "Сердца трех",
       "first_air_date": "1992",
@@ -7548,20 +7556,12 @@
       "poster_path": "/k0Pk7YqupqD75SL1teSYJH05KiD.jpg"
     },
     {
-      "rank": 445,
+      "rank": 446,
       "id": 263157,
       "title": "Остров сокровищ",
       "first_air_date": "1982",
       "vote_average": 8.173,
       "poster_path": "/6LunrOczqjSy9KytR8XPIG6JNJH.jpg"
-    },
-    {
-      "rank": 446,
-      "id": 57278,
-      "title": "Тайна",
-      "first_air_date": "2013",
-      "vote_average": 8.172,
-      "poster_path": "/zeL1acoA8ygEOJn7kUI1FItsYl0.jpg"
     },
     {
       "rank": 447,
@@ -7597,6 +7597,14 @@
     },
     {
       "rank": 451,
+      "id": 127493,
+      "title": "Ты — мой триумф",
+      "first_air_date": "2021",
+      "vote_average": 8.166,
+      "poster_path": "/l1cptXDKJZJTxryuoOvQVOIN93v.jpg"
+    },
+    {
+      "rank": 452,
       "id": 95011,
       "title": "Трудные подростки",
       "first_air_date": "2019",
@@ -7604,20 +7612,12 @@
       "poster_path": "/sbHeCwBiNbUT3UCtKjwtFnEKFzb.jpg"
     },
     {
-      "rank": 452,
+      "rank": 453,
       "id": 117067,
       "title": "КиннПорш",
       "first_air_date": "2022",
       "vote_average": 8.165,
       "poster_path": "/hdPLe50HbZHsETXQRcIP8gw7cKz.jpg"
-    },
-    {
-      "rank": 453,
-      "id": 127493,
-      "title": "Ты — мой триумф",
-      "first_air_date": "2021",
-      "vote_average": 8.165,
-      "poster_path": "/l1cptXDKJZJTxryuoOvQVOIN93v.jpg"
     },
     {
       "rank": 454,
@@ -7661,14 +7661,6 @@
     },
     {
       "rank": 459,
-      "id": 75123,
-      "title": "Хваюги",
-      "first_air_date": "2017",
-      "vote_average": 8.161,
-      "poster_path": "/kiHN36kImQ6a5Rlw9aByUsPRHUp.jpg"
-    },
-    {
-      "rank": 460,
       "id": 45994,
       "title": "Кухня",
       "first_air_date": "2012",
@@ -7676,7 +7668,7 @@
       "poster_path": "/o3M3f7nIRUVheFcjCOfAjUI1oYF.jpg"
     },
     {
-      "rank": 461,
+      "rank": 460,
       "id": 80300,
       "title": "Угрюм-река",
       "first_air_date": "1969",
@@ -7684,12 +7676,20 @@
       "poster_path": "/jbrEk3kde9Bk946PGQmu2dRLWnz.jpg"
     },
     {
-      "rank": 462,
+      "rank": 461,
       "id": 207784,
       "title": "Подземелье вкусностей",
       "first_air_date": "2024",
       "vote_average": 8.16,
       "poster_path": "/lqvcusvxvLIeJf94Pv3pxyoCEfH.jpg"
+    },
+    {
+      "rank": 462,
+      "id": 75123,
+      "title": "Хваюги",
+      "first_air_date": "2017",
+      "vote_average": 8.16,
+      "poster_path": "/kiHN36kImQ6a5Rlw9aByUsPRHUp.jpg"
     },
     {
       "rank": 463,
@@ -7829,6 +7829,14 @@
     },
     {
       "rank": 480,
+      "id": 104798,
+      "title": "Потерянный роман",
+      "first_air_date": "2020",
+      "vote_average": 8.144,
+      "poster_path": "/zJgdSwBPsnlTg5rbyp0mCFax825.jpg"
+    },
+    {
+      "rank": 481,
       "id": 47179,
       "title": "Книга семьи Гу",
       "first_air_date": "2013",
@@ -7836,20 +7844,12 @@
       "poster_path": "/laMhlW2wpDRtmmEXW2qL8d3jZF1.jpg"
     },
     {
-      "rank": 481,
+      "rank": 482,
       "id": 40143,
       "title": "Король шаманов",
       "first_air_date": "2001",
       "vote_average": 8.144,
       "poster_path": "/conBjZLX8KBc18vdQjSNegZytln.jpg"
-    },
-    {
-      "rank": 482,
-      "id": 104798,
-      "title": "Потерянный роман",
-      "first_air_date": "2020",
-      "vote_average": 8.143,
-      "poster_path": "/zJgdSwBPsnlTg5rbyp0mCFax825.jpg"
     },
     {
       "rank": 483,
@@ -7877,19 +7877,19 @@
     },
     {
       "rank": 486,
-      "id": 281010,
-      "title": "Адвокат призраков",
-      "first_air_date": "2026",
-      "vote_average": 8.142,
-      "poster_path": "/c2810H1vFenOoy2SLD5w4KgYVQe.jpg"
-    },
-    {
-      "rank": 487,
       "id": 197632,
       "title": "Королёк – птичка певчая",
       "first_air_date": "",
       "vote_average": 8.142,
       "poster_path": "/luy0CvQyWT6JnoizG6Furg0iCb9.jpg"
+    },
+    {
+      "rank": 487,
+      "id": 281010,
+      "title": "Адвокат призраков",
+      "first_air_date": "2026",
+      "vote_average": 8.141,
+      "poster_path": "/c2810H1vFenOoy2SLD5w4KgYVQe.jpg"
     },
     {
       "rank": 488,
@@ -7933,6 +7933,14 @@
     },
     {
       "rank": 493,
+      "id": 72548,
+      "title": "Ты тоже человек?",
+      "first_air_date": "2018",
+      "vote_average": 8.136,
+      "poster_path": "/5gRKiZMN49TICCRP0pjaLKYJNWK.jpg"
+    },
+    {
+      "rank": 494,
       "id": 75214,
       "title": "Вайолет Эвергарден",
       "first_air_date": "2018",
@@ -7940,31 +7948,31 @@
       "poster_path": "/84YDvMx3PBhKNbkYTfA21xXDPlm.jpg"
     },
     {
-      "rank": 494,
-      "id": 72548,
-      "title": "Ты тоже человек?",
-      "first_air_date": "2018",
-      "vote_average": 8.135,
-      "poster_path": "/5gRKiZMN49TICCRP0pjaLKYJNWK.jpg"
-    },
-    {
       "rank": 495,
       "id": 219826,
       "title": "Меня зовут Фарах",
       "first_air_date": "2023",
-      "vote_average": 8.134,
+      "vote_average": 8.135,
       "poster_path": "/Aj4qfs1KxhdfcPphWyJiTNYXirE.jpg"
     },
     {
       "rank": 496,
-      "id": 129117,
-      "title": "Один-единственный",
-      "first_air_date": "2021",
+      "id": 80507,
+      "title": "Каменская",
+      "first_air_date": "2000",
       "vote_average": 8.134,
-      "poster_path": "/jyc9HDQDmJC4PthBUdw95XJJog9.jpg"
+      "poster_path": "/6wDJUqlaFM4LkecdT2yzfPU30VU.jpg"
     },
     {
       "rank": 497,
+      "id": 129117,
+      "title": "Один-единственный",
+      "first_air_date": "2021",
+      "vote_average": 8.133,
+      "poster_path": "/jyc9HDQDmJC4PthBUdw95XJJog9.jpg"
+    },
+    {
+      "rank": 498,
       "id": 4607,
       "title": "Остаться в живых",
       "first_air_date": "2004",
@@ -7972,7 +7980,7 @@
       "poster_path": "/1YxzGh8uvxGkAkgghgOVulFuO7W.jpg"
     },
     {
-      "rank": 498,
+      "rank": 499,
       "id": 8358,
       "title": "Обмани меня",
       "first_air_date": "2009",
@@ -7980,22 +7988,14 @@
       "poster_path": "/7jFLrBhsaNy6FG1eFEOfJByTRCX.jpg"
     },
     {
-      "rank": 499,
+      "rank": 500,
       "id": 213830,
       "title": "Перевоплотился в седьмого принца, так что я буду совершенствовать свою магию как захочу",
       "first_air_date": "2024",
       "vote_average": 8.131,
       "poster_path": "/zdz35U0U24ZBbBFAbNSxjtV37kL.jpg"
-    },
-    {
-      "rank": 500,
-      "id": 62763,
-      "title": "Ничего страшного, это любовь",
-      "first_air_date": "2014",
-      "vote_average": 8.131,
-      "poster_path": "/pqwLrG9gwmNmWFIAldlCPMnRoJ4.jpg"
     }
   ],
-  "movies_cover": "https://avatars.mds.yandex.net/get-kinopoisk-image/10703859/29e1ef66-c746-4b79-b731-33d62fe19744/orig",
+  "movies_cover": "https://avatars.mds.yandex.net/get-kinopoisk-image/10835644/64434939-c398-415e-9f8b-5a852a68b236/orig",
   "series_cover": "https://avatars.mds.yandex.net/get-kinopoisk-image/10703959/f9cee917-f651-4f40-8cc3-5a44351016eb/orig"
 }
