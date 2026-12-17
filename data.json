@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "movies": [
     {
       "rank": 1,
@@ -151,7 +151,7 @@
       "title": "Леон",
       "release_date": "1994",
       "vote_average": 8.667,
-      "poster_path": "/yyjNn3Ly7ChAT2V9yOlx8QyFs82.jpg"
+      "poster_path": "/8WJ00HZKBZRlUYXxmRPW3tkfwjl.jpg"
     },
     {
       "rank": 20,
@@ -2479,7 +2479,7 @@
       "title": "В чужой шкуре",
       "release_date": "2026",
       "vote_average": 7.984,
-      "poster_path": "/gl112Rnih0fHcWBIKpVzeW84xov.jpg"
+      "poster_path": "/c0iOWu81hOcwgv3NaD9rDzyLQEf.jpg"
     },
     {
       "rank": 312,
@@ -4917,19 +4917,19 @@
     },
     {
       "rank": 116,
-      "id": 97546,
-      "title": "Тед Лассо",
-      "first_air_date": "2020",
-      "vote_average": 8.507,
-      "poster_path": "/htV1GTyatTXJB589hjiqUQPegjd.jpg"
-    },
-    {
-      "rank": 117,
       "id": 60550,
       "title": "Махабхарата",
       "first_air_date": "2013",
       "vote_average": 8.507,
       "poster_path": "/k1i8wqUzKHHn73Lkv2gSmbmzF53.jpg"
+    },
+    {
+      "rank": 117,
+      "id": 97546,
+      "title": "Тед Лассо",
+      "first_air_date": "2020",
+      "vote_average": 8.506,
+      "poster_path": "/htV1GTyatTXJB589hjiqUQPegjd.jpg"
     },
     {
       "rank": 118,
@@ -6269,19 +6269,19 @@
     },
     {
       "rank": 285,
-      "id": 1425,
-      "title": "Карточный домик",
-      "first_air_date": "2013",
-      "vote_average": 8.285,
-      "poster_path": "/ffsZwNarxYv9br5DyslkBXFspgp.jpg"
-    },
-    {
-      "rank": 286,
       "id": 68388,
       "title": "Внутри",
       "first_air_date": "2016",
       "vote_average": 8.284,
       "poster_path": "/mpQDJRrHvbbtehydHwBi4TExSZp.jpg"
+    },
+    {
+      "rank": 286,
+      "id": 1425,
+      "title": "Карточный домик",
+      "first_air_date": "2013",
+      "vote_average": 8.284,
+      "poster_path": "/ffsZwNarxYv9br5DyslkBXFspgp.jpg"
     },
     {
       "rank": 287,
@@ -6517,14 +6517,6 @@
     },
     {
       "rank": 316,
-      "id": 94664,
-      "title": "Реинкарнация безработного: История о приключениях в другом мире",
-      "first_air_date": "2021",
-      "vote_average": 8.257,
-      "poster_path": "/bC2DRV5S6BDtW0DmAqN3g3xtLoP.jpg"
-    },
-    {
-      "rank": 317,
       "id": 225180,
       "title": "Голубоглазый самурай",
       "first_air_date": "2023",
@@ -6532,7 +6524,7 @@
       "poster_path": "/lO3ZWFH7EKHadZayhwiYEgigL5.jpg"
     },
     {
-      "rank": 318,
+      "rank": 317,
       "id": 70649,
       "title": "Пока ты спишь",
       "first_air_date": "2017",
@@ -6540,7 +6532,7 @@
       "poster_path": "/5Q4lGfwarE8Xerv49scmFkrFAMk.jpg"
     },
     {
-      "rank": 319,
+      "rank": 318,
       "id": 37722,
       "title": "Одержимые мечтой",
       "first_air_date": "2011",
@@ -6548,12 +6540,20 @@
       "poster_path": "/vqlPVNTnYNoXTqyIaW2oN1qV2lZ.jpg"
     },
     {
-      "rank": 320,
+      "rank": 319,
       "id": 195773,
       "title": "Визит к Минотавру",
       "first_air_date": "1987",
       "vote_average": 8.257,
       "poster_path": "/sAiemvPIJS9IoxepEJ7nYhXUurh.jpg"
+    },
+    {
+      "rank": 320,
+      "id": 94664,
+      "title": "Реинкарнация безработного: История о приключениях в другом мире",
+      "first_air_date": "2021",
+      "vote_average": 8.256,
+      "poster_path": "/bC2DRV5S6BDtW0DmAqN3g3xtLoP.jpg"
     },
     {
       "rank": 321,
